@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>SaatPilot botanical synonyms</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <span class="leaf" aria-hidden="true"></span>
+      <div>
+        <h1 id="title">SaatPilot</h1>
+        <p id="blurb"></p>
+      </div>
+    </header>
+    <label class="row">
+      <input id="highlight" type="checkbox" />
+      <span>
+        <strong id="highlight-label"></strong>
+        <small id="highlight-state"></small>
+      </span>
+    </label>
+    <section id="site" hidden>
+      <p class="label" id="site-label"></p>
+      <p id="hostname"></p>
+      <button id="site-toggle" type="button"></button>
+    </section>
+    <p id="unavailable" class="muted" hidden></p>
+    <button id="options" class="link" type="button"></button>
+    <script src="i18n.js"></script>
+    <script src="settings.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

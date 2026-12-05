@@ -1,0 +1,25 @@
+{
+  "name": "saatpilot-botanical-synonyms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SaatPilot botanical synonyms browser extension",
+  "author": "SaatPilot <info@saatpilot.de>",
+  "homepage": "https://saatpilot.de",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/saatpilot/botanical-synonyms"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node scripts/build.mjs",
+    "refresh-genera": "python3 scripts/refresh_genera.py",
+    "icons": "python3 scripts/make_icons.py"
+  },
+  "devDependencies": {
+    "linkedom": "^0.18.12",
+    "puppeteer-core": "^26.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

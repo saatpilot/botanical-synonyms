@@ -1,0 +1,145 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font: 16px/1.45 "Segoe UI", "Helvetica Neue", sans-serif;
+  color: #1c2b24;
+  background:
+    radial-gradient(circle at top left, #e7f2ea, transparent 28%),
+    #f4f1e8;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+header {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.leaf {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background:
+    radial-gradient(circle at 62% 38%, #f4fbf6 0 26%, transparent 28%),
+    #1f6b45;
+}
+
+.brand {
+  margin: 0;
+  color: #1f6b45;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+#intro {
+  max-width: 62ch;
+}
+
+fieldset {
+  border: 1px solid #d5e3d6;
+  background: #fffcf6;
+  border-radius: 12px;
+  margin: 16px 0;
+  padding: 12px 14px;
+}
+
+legend {
+  padding: 0 6px;
+  font-weight: 600;
+}
+
+label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 6px 0;
+}
+
+.check {
+  margin: 8px 2px 0;
+}
+
+.help, .error {
+  color: #3d5348;
+  font-size: 14px;
+}
+
+.error {
+  color: #8a3b32;
+}
+
+.add {
+  display: flex;
+  gap: 8px;
+}
+
+input[type="text"] {
+  flex: 1;
+  font: inherit;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #c9dccd;
+  background: #fff;
+}
+
+button, .actions button {
+  font: inherit;
+  cursor: pointer;
+}
+
+#add, #save {
+  border: 0;
+  background: #1f6b45;
+  color: #f7f4ea;
+  border-radius: 999px;
+  padding: 8px 14px;
+}
+
+#sites {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+}
+
+#sites li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  padding: 6px 0;
+  border-top: 1px solid #e7eee8;
+}
+
+#sites button {
+  border: 1px solid #c9dccd;
+  background: #fff;
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+#saved {
+  color: #1f6b45;
+}

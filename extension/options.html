@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>SaatPilot botanical synonyms</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="leaf" aria-hidden="true"></span>
+        <div>
+          <p class="brand">SaatPilot</p>
+          <h1 id="title"></h1>
+        </div>
+      </header>
+      <p id="intro"></p>
+      <form id="form">
+        <fieldset>
+          <legend id="language-label"></legend>
+          <label><input type="radio" name="language" value="de" /> <span id="lang-de"></span></label>
+          <label><input type="radio" name="language" value="en" /> <span id="lang-en"></span></label>
+        </fieldset>
+        <fieldset>
+          <legend id="mode-label"></legend>
+          <label><input type="radio" name="mode" value="synonyms" /> <span id="mode-synonyms"></span></label>
+          <label><input type="radio" name="mode" value="vernacular" /> <span id="mode-vernacular"></span></label>
+          <label><input type="radio" name="mode" value="both" /> <span id="mode-both"></span></label>
+        </fieldset>
+        <label class="check">
+          <input id="highlight" type="checkbox" />
+          <span id="highlight-label"></span>
+        </label>
+        <fieldset>
+          <legend id="sites-label"></legend>
+          <p id="sites-help" class="help"></p>
+          <div class="add">
+            <input id="host" type="text" autocomplete="off" spellcheck="false" />
+            <button id="add" type="button"></button>
+          </div>
+          <p id="host-error" class="error" hidden></p>
+          <ul id="sites"></ul>
+          <p id="sites-empty" class="help"></p>
+        </fieldset>
+        <div class="actions">
+          <button id="save" type="submit"></button>
+          <span id="saved" hidden></span>
+        </div>
+      </form>
+    </main>
+    <script src="i18n.js"></script>
+    <script src="settings.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

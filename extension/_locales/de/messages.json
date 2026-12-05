@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "SaatPilot botanical synonyms",
+    "description": "Extension name."
+  },
+  "extDescription": {
+    "message": "Erkennt wissenschaftliche Pflanzennamen und zeigt Synonyme sowie englische Trivialnamen.",
+    "description": "Short description shown in the browser."
+  }
+}

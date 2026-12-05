@@ -1,0 +1,17 @@
+{
+  "source": "Catalogue of Life checklist 3LR",
+  "endpoint": "https://api.catalogueoflife.org/dataset/3LR/nameusage/search",
+  "kingdom": "Plantae",
+  "rank": "genus",
+  "nomCode": "botanical",
+  "statuses": [
+    "accepted",
+    "synonym",
+    "provisionally accepted"
+  ],
+  "count": 41508,
+  "generated": "2026-12-05",
+  "supplemental": [
+    "Lycopersicum"
+  ]
+}

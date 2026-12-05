@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>SaatPilot Demo</title>
+    <style>
+      body { font: 18px/1.5 Georgia, serif; max-width: 680px; margin: 40px auto; color: #1c2b24; background: #f7f4ea; }
+      h1 { font-family: "Segoe UI", sans-serif; font-weight: 600; }
+      button { font: 16px/1.2 "Segoe UI", sans-serif; padding: 8px 12px; }
+    </style>
+  </head>
+  <body>
+    <h1>Saatgut mit wissenschaftlichen Namen</h1>
+    <p>
+      Die Flügelbohne <i>Psophocarpus tetragonolobus (L.) DC.</i> ist eine tropische Hülsenfrucht.
+      Sternwinde, <i>Ipomoea quamoclit</i>, klettert am Zaun, und Katzenminze
+      <i>Nepeta cataria L.</i> steht am Beetrand.
+    </p>
+    <p>
+      Kirschtomaten gehören zu <i>Solanum lycopersicum var. cerasiforme</i>.
+      Ältere Kataloge nennen dieselbe Art noch <i>Lycopersicon esculentum</i>.
+      Pfefferminze wird als <i>Mentha × piperita</i> geführt.
+    </p>
+    <p>
+      Keine Pflanzennamen: Google Chrome, New York, Click here, Rosa parks, Minimum length.
+    </p>
+    <div id="late"></div>
+    <button id="add" type="button">Weiteren Namen laden</button>
+    <script>
+      document.getElementById("add").addEventListener("click", () => {
+        const p = document.createElement("p");
+        p.textContent = "Nachgeladen: Brassica oleracea var. italica und Mentha x piperita.";
+        document.getElementById("late").appendChild(p);
+      });
+    </script>
+  </body>
+</html>
