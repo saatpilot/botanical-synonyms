@@ -1,0 +1,23 @@
+<?php
+
+/**
+ * @file
+ * Botanical synonyms lookup block by SaatPilot (https://www.saatpilot.de).
+ */
+
+use Drupal\Core\Routing\RouteMatchInterface;
+
+/**
+ * Implements hook_help().
+ */
+function saatpilot_synonyms_help($route_name, RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    case 'help.page.saatpilot_synonyms':
+      $output = '<h2>' . t('About') . '</h2>';
+      $output .= '<p>' . t('Provides the "Botanical synonyms lookup" block. Visitors enter a scientific plant name and see the accepted name, status, family, synonyms (Catalogue of Life) and English common names (GBIF).') . '</p>';
+      $output .= '<h2>' . t('Uses') . '</h2>';
+      $output .= '<p>' . t('Place the block under Structure > Block layout. In the block settings you can choose what to show, limit the number of synonyms or fix a plant name. Only the plant name is sent to api.catalogueoflife.org and api.gbif.org; results are cached for 30 days.') . '</p>';
+      $output .= '<p>' . t('Made by <a href=":url">SaatPilot</a>, online seed shop from Germany.', [':url' => 'https://www.saatpilot.de']) . '</p>';
+      return $output;
+  }
+}

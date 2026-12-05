@@ -1,0 +1,13 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<div class="saatpilot-syn">
+    <f:if condition="{emptyInput}">
+        <p class="saatpilot-syn-error"><f:translate key="LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:result.empty" /></p>
+    </f:if>
+    <f:form action="result" method="post" class="saatpilot-syn-form" section="c{data.uid}">
+        <label for="saatpilot-syn-name-{data.uid}"><f:translate key="LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:form.label" /></label>
+        <f:form.textfield name="name" id="saatpilot-syn-name-{data.uid}" value="{name}" maxlength="180" required="1"
+            placeholder="{f:translate(key: 'LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:form.placeholder')}" />
+        <f:form.submit value="{f:translate(key: 'LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:form.submit')}" />
+    </f:form>
+</div>
+</html>

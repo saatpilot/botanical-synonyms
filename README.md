@@ -73,8 +73,14 @@ The same tool is published for other platforms. Each folder is one port. Shop: [
 | LibreOffice | [libreoffice/](libreoffice/) | LibreOffice Extension Manager. See [libreoffice/README.md](libreoffice/README.md). |
 | Python | [python/](python/) | [PyPI: saatpilot-botanical-synonyms](https://pypi.org/project/saatpilot-botanical-synonyms/) (`pip install saatpilot-botanical-synonyms`) |
 | Userscript | [userscript/](userscript/) | [Greasy Fork: SaatPilot botanical synonyms](https://greasyfork.org/en/scripts/609268-saatpilot-botanical-synonyms) (Tampermonkey, Violentmonkey, or Greasemonkey) |
+| PHP | [php/](php/) | Composer library `saatpilot/botanical-synonyms`. Also [github.com/saatpilot/botanical-synonyms-php](https://github.com/saatpilot/botanical-synonyms-php). See [php/README.md](php/README.md). |
+| TYPO3 | [typo3/](typo3/) | TYPO3 extension `saatpilot_synonyms`. Also [github.com/saatpilot/typo3-botanical-synonyms](https://github.com/saatpilot/typo3-botanical-synonyms). See [typo3/saatpilot_synonyms/README.md](typo3/saatpilot_synonyms/README.md). |
+| Drupal | [drupal/](drupal/) | Drupal 10/11 module `saatpilot_synonyms`. See [drupal/saatpilot_synonyms/README.md](drupal/saatpilot_synonyms/README.md). |
+| Joomla | [joomla/](joomla/) | Joomla 4/5/6 module `mod_saatpilot_synonyms`. See [joomla/mod_saatpilot_synonyms/README.md](joomla/mod_saatpilot_synonyms/README.md). |
+| npm | [npm/](npm/) | npm package `saatpilot-botanical-synonyms`. See [npm/README.md](npm/README.md). |
+| VS Code | [vscode/](vscode/) | VS Code extension. See [vscode/README.md](vscode/README.md). |
 
-Gleiche Funktion für QGIS, WordPress, LibreOffice, Python und als Userscript. Entwickelt von [SaatPilot](https://www.saatpilot.de).
+Gleiche Funktion für QGIS, WordPress, LibreOffice, Python, als Userscript sowie für PHP, TYPO3, Drupal, Joomla, npm und VS Code. Entwickelt von [SaatPilot](https://www.saatpilot.de).
 
 ## Privacy
 

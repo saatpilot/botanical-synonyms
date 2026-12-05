@@ -1,0 +1,35 @@
+{
+  "name": "saatpilot-botanical-synonyms",
+  "version": "1.0.0",
+  "description": "Botanical synonyms (Catalogue of Life), accepted names, families and English common names (GBIF) for scientific plant names, plus offline plant name detection in text. By SaatPilot.",
+  "keywords": ["botany", "plants", "taxonomy", "synonyms", "catalogue-of-life", "gbif", "seeds", "saatpilot"],
+  "homepage": "https://www.saatpilot.de",
+  "bugs": { "url": "https://github.com/saatpilot/botanical-synonyms/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/saatpilot/botanical-synonyms.git", "directory": "npm" },
+  "license": "MIT",
+  "author": { "name": "Steffen Bauer", "email": "info@saatpilot.de", "url": "https://www.saatpilot.de" },
+  "funding": { "type": "website", "url": "https://www.saatpilot.de" },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/index.d.mts", "default": "./dist/index.mjs" },
+      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": { "saatpilot-synonyms": "bin/cli.mjs" },
+  "files": ["dist", "data", "bin", "README.md", "README.de.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

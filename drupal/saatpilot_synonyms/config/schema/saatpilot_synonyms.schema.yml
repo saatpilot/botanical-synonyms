@@ -1,0 +1,16 @@
+block.settings.saatpilot_synonyms_lookup:
+  type: block_settings
+  label: 'Botanical synonyms lookup block'
+  mapping:
+    name:
+      type: string
+      label: 'Fixed plant name'
+    mode:
+      type: string
+      label: 'What to show'
+    language:
+      type: string
+      label: 'Language of the result labels'
+    limit:
+      type: integer
+      label: 'Maximum number of synonyms'

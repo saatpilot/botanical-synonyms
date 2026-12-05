@@ -1,0 +1,16 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  SaatPilot\SaatpilotSynonyms\:
+    resource: '../Classes/*'
+
+  SaatPilot\SaatpilotSynonyms\Service\LookupService:
+    public: true
+
+  cache.saatpilot_synonyms:
+    class: TYPO3\CMS\Core\Cache\Frontend\FrontendInterface
+    factory: ['@TYPO3\CMS\Core\Cache\CacheManager', 'getCache']
+    arguments: ['saatpilot_synonyms']

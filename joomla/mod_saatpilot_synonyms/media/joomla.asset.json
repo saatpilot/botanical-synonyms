@@ -1,0 +1,15 @@
+{
+    "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
+    "name": "mod_saatpilot_synonyms",
+    "version": "1.0.0",
+    "description": "Botanical synonyms lookup module by SaatPilot",
+    "license": "GPL-2.0-or-later",
+    "assets": [
+        {
+            "name": "mod_saatpilot_synonyms.style",
+            "description": "Styles of the botanical synonyms module",
+            "type": "style",
+            "uri": "mod_saatpilot_synonyms/css/saatpilot_synonyms.css"
+        }
+    ]
+}

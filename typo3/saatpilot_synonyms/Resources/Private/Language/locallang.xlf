@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="locallang.xlf" product-name="saatpilot_synonyms">
+        <body>
+            <trans-unit id="plugin.title"><source>Botanical synonyms lookup (SaatPilot)</source></trans-unit>
+            <trans-unit id="plugin.description"><source>Search form for scientific plant names: accepted name, synonyms and English common names.</source></trans-unit>
+            <trans-unit id="flexform.sheet"><source>Botanical synonyms</source></trans-unit>
+            <trans-unit id="flexform.mode"><source>What to show</source></trans-unit>
+            <trans-unit id="flexform.mode.both"><source>Synonyms and English common names</source></trans-unit>
+            <trans-unit id="flexform.mode.synonyms"><source>Synonyms only</source></trans-unit>
+            <trans-unit id="flexform.mode.vernacular"><source>English common names only</source></trans-unit>
+            <trans-unit id="flexform.language"><source>Language of the result labels</source></trans-unit>
+            <trans-unit id="flexform.language.auto"><source>Automatic (site language)</source></trans-unit>
+            <trans-unit id="flexform.limit"><source>Maximum number of synonyms</source></trans-unit>
+            <trans-unit id="flexform.limit.description"><source>0 = show all</source></trans-unit>
+            <trans-unit id="flexform.name"><source>Fixed plant name (optional)</source></trans-unit>
+            <trans-unit id="flexform.name.description"><source>If set, the plugin shows this plant name directly instead of a search form.</source></trans-unit>
+            <trans-unit id="form.label"><source>Scientific plant name</source></trans-unit>
+            <trans-unit id="form.placeholder"><source>e.g. Nepeta cataria</source></trans-unit>
+            <trans-unit id="form.submit"><source>Look up</source></trans-unit>
+            <trans-unit id="result.error"><source>The lookup failed because Catalogue of Life and GBIF could not be reached. Please try again later.</source></trans-unit>
+            <trans-unit id="result.again"><source>New search</source></trans-unit>
+            <trans-unit id="result.empty"><source>Please enter a scientific plant name with at least 5 characters.</source></trans-unit>
+        </body>
+    </file>
+</xliff>

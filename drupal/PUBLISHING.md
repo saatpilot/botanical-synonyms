@@ -1,0 +1,8 @@
+# Drupal module (saatpilot_synonyms)
+
+* **Name check (5 Dec 2026):** machine name `saatpilot_synonyms` free (drupal.org/project/saatpilot_synonyms: 404).
+* **Account:** https://www.drupal.org/user/register (email confirmation, no GitHub login). 2FA is optional (TFA/TOTP in the profile). New accounts must accept the Git terms of use. If https://www.drupal.org/project/add or `node/add/project-module` returns 403, the account lacks the "confirmed" role: ask in the Site Moderators queue (https://www.drupal.org/project/site_moderators) or add avatar/bio; moderators usually confirm quickly.
+* **Process:** create the project (`node/add/project-module`, starts as sandbox, can be promoted to a full project at once to reserve the name), then push the code to the project's GitLab repo on git.drupalcode.org (branch `1.0.x`, SSH key or token from the drupal.org profile), then create release `1.0.0`. Composer: `composer require drupal/saatpilot_synonyms` works automatically through packages.drupal.org (needs `saatpilot/botanical-synonyms` on Packagist first).
+* **Review:** no review needed for a full project and release. A security-advisory-coverage badge needs the separate opt-in (vetted by the Security Team, 10-day wait, review of the code); without it a "not covered" notice is shown. Backlink: project page, maintainer profile.
+* **License:** drupal.org requires GPL-2.0-or-later for hosted code (MIT is not accepted for the module itself). The MIT library stays a Composer dependency.
+* **Tests done:** Drupal 11.4.14 (SQLite): module install, block with search form (POST + validation), block with fixed name, live results; `phpcs --standard=Drupal,DrupalPractice` (drupal/coder 9.0.1): 0 errors, 0 warnings in all 9 files.

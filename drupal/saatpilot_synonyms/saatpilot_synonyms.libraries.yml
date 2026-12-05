@@ -1,0 +1,5 @@
+lookup:
+  version: 1.0.0
+  css:
+    component:
+      css/saatpilot_synonyms.css: {}

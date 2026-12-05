@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>MOD_SAATPILOT_SYNONYMS</name>
+    <author>Steffen Bauer / SaatPilot</author>
+    <creationDate>2026-12</creationDate>
+    <copyright>(C) 2026 SaatPilot (Steffen Bauer)</copyright>
+    <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+    <authorEmail>info@saatpilot.de</authorEmail>
+    <authorUrl>https://www.saatpilot.de</authorUrl>
+    <version>1.0.0</version>
+    <description>MOD_SAATPILOT_SYNONYMS_XML_DESCRIPTION</description>
+    <namespace path="src">SaatPilot\Module\BotanicalSynonyms</namespace>
+    <files>
+        <folder module="mod_saatpilot_synonyms">services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+        <folder>lib</folder>
+        <filename>LICENSE.txt</filename>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/mod_saatpilot_synonyms.ini</language>
+        <language tag="en-GB">language/en-GB/mod_saatpilot_synonyms.sys.ini</language>
+        <language tag="de-DE">language/de-DE/mod_saatpilot_synonyms.ini</language>
+        <language tag="de-DE">language/de-DE/mod_saatpilot_synonyms.sys.ini</language>
+    </languages>
+    <media destination="mod_saatpilot_synonyms" folder="media">
+        <folder>css</folder>
+        <filename>joomla.asset.json</filename>
+    </media>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field name="name" type="text" label="MOD_SAATPILOT_SYNONYMS_FIELD_NAME_LABEL" description="MOD_SAATPILOT_SYNONYMS_FIELD_NAME_DESC" maxlength="180" filter="string" />
+                <field name="mode" type="list" label="MOD_SAATPILOT_SYNONYMS_FIELD_MODE_LABEL" default="both" validate="options">
+                    <option value="both">MOD_SAATPILOT_SYNONYMS_MODE_BOTH</option>
+                    <option value="synonyms">MOD_SAATPILOT_SYNONYMS_MODE_SYNONYMS</option>
+                    <option value="vernacular">MOD_SAATPILOT_SYNONYMS_MODE_VERNACULAR</option>
+                </field>
+                <field name="label_language" type="list" label="MOD_SAATPILOT_SYNONYMS_FIELD_LANG_LABEL" default="auto" validate="options">
+                    <option value="auto">MOD_SAATPILOT_SYNONYMS_LANG_AUTO</option>
+                    <option value="en">English</option>
+                    <option value="de">Deutsch</option>
+                </field>
+                <field name="limit" type="number" label="MOD_SAATPILOT_SYNONYMS_FIELD_LIMIT_LABEL" description="MOD_SAATPILOT_SYNONYMS_FIELD_LIMIT_DESC" default="0" min="0" max="500" filter="integer" />
+            </fieldset>
+            <fieldset name="advanced">
+                <field name="layout" type="modulelayout" label="JFIELD_ALT_LAYOUT_LABEL" class="form-select" validate="moduleLayout" />
+                <field name="moduleclass_sfx" type="textarea" label="COM_MODULES_FIELD_MODULECLASS_SFX_LABEL" rows="3" validate="CssIdentifier" />
+            </fieldset>
+        </fields>
+    </config>
+    <updateservers>
+        <server type="extension" priority="1" name="SaatPilot Botanical Synonyms">https://raw.githubusercontent.com/saatpilot/botanical-synonyms/main/joomla/updates.xml</server>
+    </updateservers>
+</extension>

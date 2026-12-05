@@ -1,0 +1,75 @@
+<T3DataStructure>
+    <sheets>
+        <sDEF>
+            <ROOT>
+                <sheetTitle>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.sheet</sheetTitle>
+                <type>array</type>
+                <el>
+                    <settings.mode>
+                        <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.mode</label>
+                        <config>
+                            <type>select</type>
+                            <renderType>selectSingle</renderType>
+                            <items>
+                                <numIndex index="0">
+                                    <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.mode.both</label>
+                                    <value>both</value>
+                                </numIndex>
+                                <numIndex index="1">
+                                    <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.mode.synonyms</label>
+                                    <value>synonyms</value>
+                                </numIndex>
+                                <numIndex index="2">
+                                    <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.mode.vernacular</label>
+                                    <value>vernacular</value>
+                                </numIndex>
+                            </items>
+                        </config>
+                    </settings.mode>
+                    <settings.language>
+                        <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.language</label>
+                        <config>
+                            <type>select</type>
+                            <renderType>selectSingle</renderType>
+                            <items>
+                                <numIndex index="0">
+                                    <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.language.auto</label>
+                                    <value>auto</value>
+                                </numIndex>
+                                <numIndex index="1">
+                                    <label>English</label>
+                                    <value>en</value>
+                                </numIndex>
+                                <numIndex index="2">
+                                    <label>Deutsch</label>
+                                    <value>de</value>
+                                </numIndex>
+                            </items>
+                        </config>
+                    </settings.language>
+                    <settings.limit>
+                        <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.limit</label>
+                        <description>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.limit.description</description>
+                        <config>
+                            <type>number</type>
+                            <default>0</default>
+                            <range>
+                                <lower>0</lower>
+                                <upper>500</upper>
+                            </range>
+                        </config>
+                    </settings.limit>
+                    <settings.name>
+                        <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.name</label>
+                        <description>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.name.description</description>
+                        <config>
+                            <type>input</type>
+                            <size>40</size>
+                            <max>180</max>
+                        </config>
+                    </settings.name>
+                </el>
+            </ROOT>
+        </sDEF>
+    </sheets>
+</T3DataStructure>

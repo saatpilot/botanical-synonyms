@@ -1,0 +1,10 @@
+services:
+  cache.saatpilot_synonyms:
+    class: Drupal\Core\Cache\CacheBackendInterface
+    tags:
+      - { name: cache.bin }
+    factory: ['@cache_factory', 'get']
+    arguments: [saatpilot_synonyms]
+  saatpilot_synonyms.lookup:
+    class: Drupal\saatpilot_synonyms\Service\LookupService
+    arguments: ['@http_client', '@cache.saatpilot_synonyms', '@datetime.time']

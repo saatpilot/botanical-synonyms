@@ -1,0 +1,15 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<div class="saatpilot-syn">
+    <f:if condition="{error}">
+        <f:then>
+            <p class="saatpilot-syn-error"><f:translate key="LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:result.error" /></p>
+        </f:then>
+        <f:else>
+            <f:format.raw>{resultHtml}</f:format.raw>
+        </f:else>
+    </f:if>
+    <f:if condition="{showAgain}">
+        <p><f:link.action action="form" class="saatpilot-syn-again"><f:translate key="LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:result.again" /></f:link.action></p>
+    </f:if>
+</div>
+</html>

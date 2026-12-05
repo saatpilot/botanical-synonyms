@@ -1,4 +1,6 @@
 node_modules/
+vendor/
+.vscode-test/
 dist/
 __pycache__/
 *.pyc

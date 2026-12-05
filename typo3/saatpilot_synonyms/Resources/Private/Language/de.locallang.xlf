@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="de" datatype="plaintext" original="locallang.xlf" product-name="saatpilot_synonyms">
+        <body>
+            <trans-unit id="plugin.title"><source>Botanical synonyms lookup (SaatPilot)</source><target>Botanische Synonyme (SaatPilot)</target></trans-unit>
+            <trans-unit id="plugin.description"><source>Search form for scientific plant names: accepted name, synonyms and English common names.</source><target>Suchformular für wissenschaftliche Pflanzennamen: akzeptierter Name, Synonyme und englische Trivialnamen.</target></trans-unit>
+            <trans-unit id="flexform.sheet"><source>Botanical synonyms</source><target>Botanische Synonyme</target></trans-unit>
+            <trans-unit id="flexform.mode"><source>What to show</source><target>Was anzeigen</target></trans-unit>
+            <trans-unit id="flexform.mode.both"><source>Synonyms and English common names</source><target>Synonyme und englische Trivialnamen</target></trans-unit>
+            <trans-unit id="flexform.mode.synonyms"><source>Synonyms only</source><target>Nur Synonyme</target></trans-unit>
+            <trans-unit id="flexform.mode.vernacular"><source>English common names only</source><target>Nur englische Trivialnamen</target></trans-unit>
+            <trans-unit id="flexform.language"><source>Language of the result labels</source><target>Sprache der Beschriftungen</target></trans-unit>
+            <trans-unit id="flexform.language.auto"><source>Automatic (site language)</source><target>Automatisch (Sprache der Website)</target></trans-unit>
+            <trans-unit id="flexform.limit"><source>Maximum number of synonyms</source><target>Maximale Anzahl Synonyme</target></trans-unit>
+            <trans-unit id="flexform.limit.description"><source>0 = show all</source><target>0 = alle anzeigen</target></trans-unit>
+            <trans-unit id="flexform.name"><source>Fixed plant name (optional)</source><target>Fester Pflanzenname (optional)</target></trans-unit>
+            <trans-unit id="flexform.name.description"><source>If set, the plugin shows this plant name directly instead of a search form.</source><target>Wenn gesetzt, zeigt das Plugin diesen Pflanzennamen direkt an, statt eines Suchformulars.</target></trans-unit>
+            <trans-unit id="form.label"><source>Scientific plant name</source><target>Wissenschaftlicher Pflanzenname</target></trans-unit>
+            <trans-unit id="form.placeholder"><source>e.g. Nepeta cataria</source><target>z. B. Nepeta cataria</target></trans-unit>
+            <trans-unit id="form.submit"><source>Look up</source><target>Nachschlagen</target></trans-unit>
+            <trans-unit id="result.error"><source>The lookup failed because Catalogue of Life and GBIF could not be reached. Please try again later.</source><target>Die Abfrage ist fehlgeschlagen, weil Catalogue of Life und GBIF nicht erreichbar waren. Bitte später erneut versuchen.</target></trans-unit>
+            <trans-unit id="result.again"><source>New search</source><target>Neue Suche</target></trans-unit>
+            <trans-unit id="result.empty"><source>Please enter a scientific plant name with at least 5 characters.</source><target>Bitte einen wissenschaftlichen Pflanzennamen mit mindestens 5 Zeichen eingeben.</target></trans-unit>
+        </body>
+    </file>
+</xliff>

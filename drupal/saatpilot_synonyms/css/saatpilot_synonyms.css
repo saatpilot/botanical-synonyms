@@ -1,0 +1,6 @@
+.saatpilot-syn-result dl.saatpilot-syn-facts { margin: 0 0 1em; }
+.saatpilot-syn-result dt { font-weight: 600; }
+.saatpilot-syn-result dd { margin: 0 0 0.4em; }
+.saatpilot-syn-list { margin: 0 0 1em 1.2em; }
+.saatpilot-syn-homotypic::marker { content: "= "; }
+.saatpilot-syn-credit { font-size: 0.85em; opacity: 0.8; }

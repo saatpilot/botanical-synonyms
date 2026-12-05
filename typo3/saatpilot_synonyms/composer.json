@@ -1,0 +1,44 @@
+{
+    "name": "saatpilot/typo3-botanical-synonyms",
+    "description": "TYPO3 plugin and Fluid ViewHelper for botanical synonyms, accepted names, families and English common names of scientific plant names (Catalogue of Life, GBIF). By SaatPilot.",
+    "type": "typo3-cms-extension",
+    "keywords": ["TYPO3 CMS", "botany", "plants", "taxonomy", "synonyms", "saatpilot"],
+    "homepage": "https://www.saatpilot.de",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Steffen Bauer",
+            "email": "info@saatpilot.de",
+            "homepage": "https://www.saatpilot.de",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/saatpilot/botanical-synonyms/issues",
+        "source": "https://github.com/saatpilot/botanical-synonyms/tree/main/typo3/saatpilot_synonyms"
+    },
+    "require": {
+        "php": ">=8.1",
+        "typo3/cms-core": "^12.4 || ^13.4",
+        "typo3/cms-extbase": "^12.4 || ^13.4",
+        "typo3/cms-fluid": "^12.4 || ^13.4",
+        "saatpilot/botanical-synonyms": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SaatPilot\\SaatpilotSynonyms\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "saatpilot_synonyms"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "typo3/class-alias-loader": true,
+            "typo3/cms-composer-installers": true
+        }
+    }
+}

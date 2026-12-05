@@ -1,0 +1,10 @@
+# Joomla module (mod_saatpilot_synonyms) and JED listing
+
+* **Files:** `mod_saatpilot_synonyms-1.0.0.zip` (installable), `updates.xml` (update server, sha256 of the zip), `landing/index.html` (static EN+DE extension page for JED), `build.sh`.
+* **Update server:** manifest points to `https://raw.githubusercontent.com/saatpilot/botanical-synonyms/main/joomla/updates.xml`; the download URL in it is `https://github.com/saatpilot/botanical-synonyms/releases/download/joomla-v1.0.0/mod_saatpilot_synonyms-1.0.0.zip`, so create that GitHub release with exactly this zip (the sha256 in `updates.xml` is for this build; re-run `build.sh` only if you change code).
+* **Landing page:** JED needs a dedicated extension page with description, download and support links. `landing/index.html` can be hosted on GitHub Pages or (better for the backlink) at e.g. `https://www.saatpilot.de/joomla-botanical-synonyms`.
+* **Name check:** "SaatPilot Botanical Synonyms" does not start with "Joomla" and is not listed on JED; no registry key needed.
+* **Account:** Joomla account at https://identity.joomla.org (email confirmation), then register at https://extensions.joomla.org ("Register", same identity login), complete the profile, then Profile -> "Submit extension". No GitHub login, no mandatory 2FA (optional TOTP).
+* **JED rules:** GPL (done: GPL-2.0-or-later, GPL notices in XML and PHP, GPL text in `LICENSE.txt`), update server (done), working main-site, documentation and support links, extension submitted by its author, max 3 listings at once, no short URLs. Free extensions must not need a paid account.
+* **Review:** manual by the JED team, typically 1 to 4 weeks; rejections list error codes (e.g. US1 update server, links).
+* **Tests done:** installed into real Joomla 5.4.12 (MariaDB) via CLI: module form with CSRF token (POST, rejected without token), fixed-name module (de labels), live results. Also installed and tested on Joomla 6.2.2 (same checks). Joomla 4.4 not tested (manifest declares it; code uses only the J4+ module API).
