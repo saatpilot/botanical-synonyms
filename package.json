@@ -4,7 +4,7 @@
   "private": true,
   "description": "SaatPilot botanical synonyms browser extension",
   "author": "SaatPilot <info@saatpilot.de>",
-  "homepage": "https://saatpilot.de",
+  "homepage": "https://www.saatpilot.de",
   "repository": {
     "type": "git",
     "url": "https://github.com/saatpilot/botanical-synonyms"

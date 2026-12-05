@@ -14,11 +14,11 @@ Nothing is sent to a server until a name is clicked, and then only that scientif
 
 ## Made by SaatPilot
 
-**Made by [SaatPilot](https://saatpilot.de).**
+**Made by [SaatPilot](https://www.saatpilot.de).**
 
 SaatPilot is an online seed shop in Bad Liebenzell, Germany: vegetable, herb, and flower seeds, with sowing guidance and plant knowledge. This extension is published so gardeners and readers can look up the older and accepted botanical names they meet on the web.
 
-- Shop: [https://saatpilot.de](https://saatpilot.de)
+- Shop: [https://www.saatpilot.de](https://www.saatpilot.de)
 - Extension source: [https://github.com/saatpilot/botanical-synonyms](https://github.com/saatpilot/botanical-synonyms)
 
 ## Install
@@ -60,7 +60,7 @@ Open `demo/seed-page.html` through a local web server. Extensions do not run on 
 
 ## Kurz auf Deutsch
 
-Die Erweiterung erkennt wissenschaftliche Pflanzennamen auf Webseiten. Die Erkennung läuft lokal über etwa 41.500 Gattungen. Ein Klick zeigt Synonyme aus dem [Catalogue of Life](https://www.catalogueoflife.org/) oder englische Trivialnamen aus [GBIF](https://www.gbif.org/). Ergebnisse bleiben 30 Tage im lokalen Speicher. Es gibt kein Tracking. Entwickelt von [SaatPilot](https://saatpilot.de), dem Online-Saatgutshop aus Bad Liebenzell.
+Die Erweiterung erkennt wissenschaftliche Pflanzennamen auf Webseiten. Die Erkennung läuft lokal über etwa 41.500 Gattungen. Ein Klick zeigt Synonyme aus dem [Catalogue of Life](https://www.catalogueoflife.org/) oder englische Trivialnamen aus [GBIF](https://www.gbif.org/). Ergebnisse bleiben 30 Tage im lokalen Speicher. Es gibt kein Tracking. Entwickelt von [SaatPilot](https://www.saatpilot.de), dem Online-Saatgutshop aus Bad Liebenzell.
 
 ## Privacy
 
