@@ -62,6 +62,20 @@ Open `demo/seed-page.html` through a local web server. Extensions do not run on 
 
 Die Erweiterung erkennt wissenschaftliche Pflanzennamen auf Webseiten. Die Erkennung läuft lokal über etwa 41.500 Gattungen. Ein Klick zeigt Synonyme aus dem [Catalogue of Life](https://www.catalogueoflife.org/) oder englische Trivialnamen aus [GBIF](https://www.gbif.org/). Ergebnisse bleiben 30 Tage im lokalen Speicher. Es gibt kein Tracking. Entwickelt von [SaatPilot](https://www.saatpilot.de), dem Online-Saatgutshop aus Bad Liebenzell.
 
+## Other platforms / Weitere Plattformen
+
+The same tool is published for other platforms. Each folder is one port. Shop: [https://www.saatpilot.de](https://www.saatpilot.de).
+
+| Platform | In this repository | Listing |
+| --- | --- | --- |
+| QGIS | [qgis/](qgis/) | QGIS plugin manager. See [qgis/README.md](qgis/README.md). |
+| WordPress | [wordpress/](wordpress/) | WordPress plugin upload. See [wordpress/README.md](wordpress/README.md). |
+| LibreOffice | [libreoffice/](libreoffice/) | LibreOffice Extension Manager. See [libreoffice/README.md](libreoffice/README.md). |
+| Python | [python/](python/) | [PyPI: saatpilot-botanical-synonyms](https://pypi.org/project/saatpilot-botanical-synonyms/) (`pip install saatpilot-botanical-synonyms`) |
+| Userscript | [userscript/](userscript/) | [Greasy Fork: SaatPilot botanical synonyms](https://greasyfork.org/en/scripts/609268-saatpilot-botanical-synonyms) (Tampermonkey, Violentmonkey, or Greasemonkey) |
+
+Gleiche Funktion für QGIS, WordPress, LibreOffice, Python und als Userscript. Entwickelt von [SaatPilot](https://www.saatpilot.de).
+
 ## Privacy
 
 - Name detection runs entirely in the browser. It uses the local genus list and a stopword list. The page address and the page text are not uploaded.

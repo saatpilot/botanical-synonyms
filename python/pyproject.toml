@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saatpilot-botanical-synonyms"
+version = "1.0.0"
+description = "Botanical synonyms (Catalogue of Life) and English common names (GBIF) for scientific plant names, plus plant-name detection in text. By SaatPilot."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "SaatPilot (Steffen Bauer)", email = "info@saatpilot.de" }]
+keywords = ["botany", "plants", "taxonomy", "synonyms", "catalogue of life", "gbif", "gardening", "scientific names"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Education",
+  "Natural Language :: English",
+  "Natural Language :: German",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.saatpilot.de"
+Source = "https://github.com/saatpilot/botanical-synonyms"
+Issues = "https://github.com/saatpilot/botanical-synonyms/issues"
+"Seed shop" = "https://www.saatpilot.de"
+
+[project.scripts]
+saatpilot-synonyms = "saatpilot_botanical_synonyms.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+saatpilot_botanical_synonyms = ["data/*.txt", "py.typed"]

@@ -1,0 +1,12 @@
+span.saatpilot-taxon {
+  border-bottom: 1px dotted #1f6b45 !important;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+span.saatpilot-taxon:hover,
+span.saatpilot-taxon:focus-visible {
+  background-color: rgba(31, 107, 69, 0.14);
+  outline: 1px solid #1f6b45;
+  outline-offset: 1px;
+}

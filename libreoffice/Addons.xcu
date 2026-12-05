@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry" xmlns:xs="http://www.w3.org/2001/XMLSchema" oor:name="Addons" oor:package="org.openoffice.Office">
+  <node oor:name="AddonUI">
+    <node oor:name="OfficeMenuBarMerging">
+      <node oor:name="de.saatpilot.botanicalsynonyms" oor:op="replace">
+        <node oor:name="M1" oor:op="replace">
+          <prop oor:name="MergePoint"><value>.uno:ToolsMenu\.uno:WordCountDialog</value></prop>
+          <prop oor:name="MergeCommand"><value>AddAfter</value></prop>
+          <prop oor:name="MergeFallback"><value>AddPath</value></prop>
+          <node oor:name="MenuItems">
+            <node oor:name="M1" oor:op="replace">
+              <prop oor:name="URL"><value>service:de.saatpilot.BotanicalSynonyms?show</value></prop>
+              <prop oor:name="Title"><value xml:lang="en-US">Botanical Synonyms (SaatPilot)</value><value xml:lang="de">Botanische Synonyme (SaatPilot)</value></prop>
+              <prop oor:name="Target"><value>_self</value></prop>
+              <prop oor:name="Context"><value>com.sun.star.text.TextDocument,com.sun.star.sheet.SpreadsheetDocument,com.sun.star.presentation.PresentationDocument,com.sun.star.drawing.DrawingDocument</value></prop>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node oor:name="OfficeMenuBar">
+    </node>
+  </node>
+</oor:component-data>
