@@ -65,10 +65,11 @@ final class LookupController extends ActionController
     private function resolveLanguage(): string
     {
         $setting = (string)($this->settings['language'] ?? 'auto');
-        if ($setting === 'de' || $setting === 'en') {
-            return $setting;
+        if ($setting !== '' && $setting !== 'auto') {
+            return \SaatPilot\BotanicalSynonyms\Formatter::normalizeLang($setting);
         }
         $language = $this->request->getAttribute('language');
-        return $language instanceof SiteLanguage && $language->getLocale()->getLanguageCode() === 'de' ? 'de' : 'en';
+        $code = $language instanceof SiteLanguage ? $language->getLocale()->getLanguageCode() : 'en';
+        return \SaatPilot\BotanicalSynonyms\Formatter::normalizeLang($code);
     }
 }

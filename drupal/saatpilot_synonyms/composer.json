@@ -19,6 +19,6 @@
     "require": {
         "php": ">=8.1",
         "drupal/core": "^10.3 || ^11",
-        "saatpilot/botanical-synonyms": "^1.0"
+        "saatpilot/botanical-synonyms": "^1.1"
     }
 }

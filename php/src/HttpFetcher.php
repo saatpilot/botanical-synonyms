@@ -11,7 +11,7 @@ namespace SaatPilot\BotanicalSynonyms;
  */
 final class HttpFetcher
 {
-    public const USER_AGENT = 'saatpilot-botanical-synonyms/1.0 (+https://www.saatpilot.de)';
+    public const USER_AGENT = 'saatpilot-botanical-synonyms/1.1 (+https://www.saatpilot.de)';
 
     public function __construct(private readonly int $timeout = 15)
     {

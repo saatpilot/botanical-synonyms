@@ -1,0 +1,4 @@
+Selecteer een wetenschappelijke plantennaam (bijv. Nepeta cataria) in Writer, Calc of Impress en kies Extra > Botanische synoniemen (SaatPilot). Een dialoog toont de geaccepteerde naam, de taxonomische status, de familie, alle bekende synoniemen (Catalogue of Life) en de Engelse volksnamen (GBIF). In Writer volstaat het ook de cursor op een naam te zetten.
+Alleen de geselecteerde naam wordt naar de openbare API's api.catalogueoflife.org en api.gbif.org gestuurd. Geen tracking.
+Gemaakt door SaatPilot, online zaadwinkel uit Duitsland: https://www.saatpilot.de - Bron: https://github.com/saatpilot/botanical-synonyms
+Catalogue of Life: https://www.catalogueoflife.org/howto/cite (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Contact: https://www.catalogueoflife.org/howto/contact

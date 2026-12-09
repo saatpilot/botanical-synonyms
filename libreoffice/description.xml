@@ -3,15 +3,23 @@
              xmlns:d="http://openoffice.org/extensions/description/2006"
              xmlns:xlink="http://www.w3.org/1999/xlink">
   <identifier value="de.saatpilot.botanical-synonyms"/>
-  <version value="1.0.0"/>
+  <version value="1.1.0"/>
   <platform value="all"/>
   <display-name>
     <name lang="en">SaatPilot Botanical Synonyms</name>
     <name lang="de">SaatPilot Botanische Synonyme</name>
+    <name lang="fr">SaatPilot synonymes botaniques</name>
+    <name lang="es">SaatPilot sinónimos botánicos</name>
+    <name lang="it">SaatPilot sinonimi botanici</name>
+    <name lang="nl">SaatPilot botanische synoniemen</name>
   </display-name>
   <publisher>
     <name xlink:href="https://www.saatpilot.de" lang="en">SaatPilot</name>
     <name xlink:href="https://www.saatpilot.de" lang="de">SaatPilot</name>
+    <name xlink:href="https://www.saatpilot.de" lang="fr">SaatPilot</name>
+    <name xlink:href="https://www.saatpilot.de" lang="es">SaatPilot</name>
+    <name xlink:href="https://www.saatpilot.de" lang="it">SaatPilot</name>
+    <name xlink:href="https://www.saatpilot.de" lang="nl">SaatPilot</name>
   </publisher>
   <release-notes>
     <src xlink:href="https://github.com/saatpilot/botanical-synonyms/releases" lang="en"/>
@@ -19,6 +27,10 @@
   <extension-description>
     <src xlink:href="description/description_en.txt" lang="en"/>
     <src xlink:href="description/description_de.txt" lang="de"/>
+    <src xlink:href="description/description_fr.txt" lang="fr"/>
+    <src xlink:href="description/description_es.txt" lang="es"/>
+    <src xlink:href="description/description_it.txt" lang="it"/>
+    <src xlink:href="description/description_nl.txt" lang="nl"/>
   </extension-description>
   <icon>
     <default xlink:href="images/icon.png"/>

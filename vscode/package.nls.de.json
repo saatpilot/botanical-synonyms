@@ -1,0 +1,12 @@
+{
+  "displayName": "SaatPilot Botanische Synonyme",
+  "description": "Botanische Synonyme, akzeptierte Namen und englische Trivialnamen wissenschaftlicher Pflanzennamen (Catalogue of Life, GBIF) direkt im Editor nachschlagen und ersetzen.",
+  "config.title": "SaatPilot Botanische Synonyme",
+  "config.language": "Sprache der Beschriftungen und Meldungen. Automatisch folgt der Anzeigesprache des Editors und fällt sonst auf Englisch zurück.",
+  "config.author": "Die Autorenangabe (z. B. „L.“) beim Ersetzen eines Pflanzennamens mit übernehmen.",
+  "cmd.lookup": "Botanische Synonyme nachschlagen",
+  "cmd.replace": "Pflanzennamen durch den akzeptierten Namen ersetzen",
+  "cmd.list": "Pflanzennamen in diesem Dokument auflisten",
+  "cmd.report": "Synonymbericht zum Pflanzennamen anzeigen",
+  "cmd.website": "SaatPilot-Website öffnen"
+}

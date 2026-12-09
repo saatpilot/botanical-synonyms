@@ -1,10 +1,242 @@
 {
   "extName": {
-    "message": "SaatPilot botanical synonyms",
-    "description": "Extension name."
+    "message": "SaatPilot botanische Synonyme",
+    "description": "extName"
   },
   "extDescription": {
     "message": "Erkennt wissenschaftliche Pflanzennamen und zeigt Synonyme sowie englische Trivialnamen.",
-    "description": "Short description shown in the browser."
+    "description": "extDescription"
+  },
+  "popupTitle": {
+    "message": "SaatPilot",
+    "description": "popupTitle"
+  },
+  "popupBlurb": {
+    "message": "Wissenschaftliche Pflanzennamen auf der Seite erkennen.",
+    "description": "popupBlurb"
+  },
+  "highlight": {
+    "message": "Markierung",
+    "description": "highlight"
+  },
+  "highlightOn": {
+    "message": "Markierung ist an",
+    "description": "highlightOn"
+  },
+  "highlightOff": {
+    "message": "Markierung ist aus",
+    "description": "highlightOff"
+  },
+  "thisSite": {
+    "message": "Diese Website",
+    "description": "thisSite"
+  },
+  "disableSite": {
+    "message": "Hier ausblenden",
+    "description": "disableSite"
+  },
+  "enableSite": {
+    "message": "Hier wieder markieren",
+    "description": "enableSite"
+  },
+  "siteUnavailable": {
+    "message": "Auf dieser Seite nicht verfügbar.",
+    "description": "siteUnavailable"
+  },
+  "openOptions": {
+    "message": "Einstellungen",
+    "description": "openOptions"
+  },
+  "optionsTitle": {
+    "message": "Einstellungen",
+    "description": "optionsTitle"
+  },
+  "optionsIntro": {
+    "message": "SaatPilot erkennt wissenschaftliche Pflanzennamen lokal. Erst ein Klick fragt Catalogue of Life nach Synonymen und GBIF nach englischen Trivialnamen. Es gibt kein Tracking.",
+    "description": "optionsIntro"
+  },
+  "language": {
+    "message": "Sprache",
+    "description": "language"
+  },
+  "german": {
+    "message": "Deutsch",
+    "description": "german"
+  },
+  "english": {
+    "message": "Englisch",
+    "description": "english"
+  },
+  "french": {
+    "message": "Französisch",
+    "description": "french"
+  },
+  "spanish": {
+    "message": "Spanisch",
+    "description": "spanish"
+  },
+  "italian": {
+    "message": "Italienisch",
+    "description": "italian"
+  },
+  "dutch": {
+    "message": "Niederländisch",
+    "description": "dutch"
+  },
+  "displayMode": {
+    "message": "Anzeige im Kasten",
+    "description": "displayMode"
+  },
+  "synonyms": {
+    "message": "Synonyme",
+    "description": "synonyms"
+  },
+  "englishNames": {
+    "message": "Englische Namen",
+    "description": "englishNames"
+  },
+  "both": {
+    "message": "Beides",
+    "description": "both"
+  },
+  "highlightEnabled": {
+    "message": "Namen auf Webseiten markieren",
+    "description": "highlightEnabled"
+  },
+  "disabledSites": {
+    "message": "Websites ohne Markierung",
+    "description": "disabledSites"
+  },
+  "disabledSitesHelp": {
+    "message": "Hostname genau so, wie er in der Adresszeile steht, zum Beispiel saatpilot.de.",
+    "description": "disabledSitesHelp"
+  },
+  "addSite": {
+    "message": "Hinzufügen",
+    "description": "addSite"
+  },
+  "remove": {
+    "message": "Entfernen",
+    "description": "remove"
+  },
+  "invalidHost": {
+    "message": "Das ist kein Hostname.",
+    "description": "invalidHost"
+  },
+  "emptySites": {
+    "message": "Keine Website ausgenommen.",
+    "description": "emptySites"
+  },
+  "save": {
+    "message": "Speichern",
+    "description": "save"
+  },
+  "saved": {
+    "message": "Gespeichert.",
+    "description": "saved"
+  },
+  "close": {
+    "message": "Schließen",
+    "description": "close"
+  },
+  "loading": {
+    "message": "Wird geladen …",
+    "description": "loading"
+  },
+  "notFound": {
+    "message": "Kein Pflanzeneintrag im Catalogue of Life oder bei GBIF.",
+    "description": "notFound"
+  },
+  "networkError": {
+    "message": "Die Quellen sind gerade nicht erreichbar. Bitte später erneut versuchen.",
+    "description": "networkError"
+  },
+  "acceptedName": {
+    "message": "Akzeptierter Name",
+    "description": "acceptedName"
+  },
+  "synonymOf": {
+    "message": "Synonym von",
+    "description": "synonymOf"
+  },
+  "statusLabel": {
+    "message": "Status",
+    "description": "statusLabel"
+  },
+  "statusAccepted": {
+    "message": "akzeptiert",
+    "description": "statusAccepted"
+  },
+  "statusProvisional": {
+    "message": "vorläufig akzeptiert",
+    "description": "statusProvisional"
+  },
+  "statusSynonym": {
+    "message": "Synonym",
+    "description": "statusSynonym"
+  },
+  "statusAmbiguous": {
+    "message": "unklares Synonym",
+    "description": "statusAmbiguous"
+  },
+  "family": {
+    "message": "Familie",
+    "description": "family"
+  },
+  "noSynonyms": {
+    "message": "Keine Synonyme verzeichnet.",
+    "description": "noSynonyms"
+  },
+  "noEnglish": {
+    "message": "Keine englischen Trivialnamen bei GBIF.",
+    "description": "noEnglish"
+  },
+  "homotypicTitle": {
+    "message": "Homotypisches Synonym (gleicher Typus)",
+    "description": "homotypicTitle"
+  },
+  "sourceCol": {
+    "message": "Eintrag im Catalogue of Life",
+    "description": "sourceCol"
+  },
+  "sourceGbif": {
+    "message": "Eintrag bei GBIF",
+    "description": "sourceGbif"
+  },
+  "countSynonyms": {
+    "message": "$COUNT$ Synonyme",
+    "description": "countSynonyms",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "countNames": {
+    "message": "$COUNT$ englische Namen",
+    "description": "countNames",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "menuToggleHighlight": {
+    "message": "Markierung an/aus (überall)",
+    "description": "menuToggleHighlight"
+  },
+  "menuToggleSite": {
+    "message": "Auf dieser Website an/aus",
+    "description": "menuToggleSite"
+  },
+  "menuCycleDisplay": {
+    "message": "Anzeige: Synonyme / Englisch / Beides",
+    "description": "menuCycleDisplay"
+  },
+  "menuCycleLanguage": {
+    "message": "Oberflächensprache wechseln",
+    "description": "menuCycleLanguage"
   }
 }

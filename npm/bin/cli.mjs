@@ -19,7 +19,7 @@ for (let i = 0; i < args.length; i++) {
 if (opt.help || (!names.length && !opt.find)) {
   console.log(`saatpilot-synonyms [options] "Nepeta cataria" ...
   -m, --mode synonyms|vernacular|both   what to print (default both)
-  -l, --lang en|de                      output labels
+  -l, --lang en|de|fr|es|it|nl         output labels (English is the fallback)
       --json                            raw JSON records
       --find FILE|-                     detect plant names in a text file ('-' = stdin)
       --lookup-found                    with --find: also look up every detected name

@@ -7,7 +7,7 @@
     <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
     <authorEmail>info@saatpilot.de</authorEmail>
     <authorUrl>https://www.saatpilot.de</authorUrl>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
     <description>MOD_SAATPILOT_SYNONYMS_XML_DESCRIPTION</description>
     <namespace path="src">SaatPilot\Module\BotanicalSynonyms</namespace>
     <files>
@@ -22,6 +22,14 @@
         <language tag="en-GB">language/en-GB/mod_saatpilot_synonyms.sys.ini</language>
         <language tag="de-DE">language/de-DE/mod_saatpilot_synonyms.ini</language>
         <language tag="de-DE">language/de-DE/mod_saatpilot_synonyms.sys.ini</language>
+        <language tag="fr-FR">language/fr-FR/mod_saatpilot_synonyms.ini</language>
+        <language tag="fr-FR">language/fr-FR/mod_saatpilot_synonyms.sys.ini</language>
+        <language tag="es-ES">language/es-ES/mod_saatpilot_synonyms.ini</language>
+        <language tag="es-ES">language/es-ES/mod_saatpilot_synonyms.sys.ini</language>
+        <language tag="it-IT">language/it-IT/mod_saatpilot_synonyms.ini</language>
+        <language tag="it-IT">language/it-IT/mod_saatpilot_synonyms.sys.ini</language>
+        <language tag="nl-NL">language/nl-NL/mod_saatpilot_synonyms.ini</language>
+        <language tag="nl-NL">language/nl-NL/mod_saatpilot_synonyms.sys.ini</language>
     </languages>
     <media destination="mod_saatpilot_synonyms" folder="media">
         <folder>css</folder>
@@ -38,8 +46,12 @@
                 </field>
                 <field name="label_language" type="list" label="MOD_SAATPILOT_SYNONYMS_FIELD_LANG_LABEL" default="auto" validate="options">
                     <option value="auto">MOD_SAATPILOT_SYNONYMS_LANG_AUTO</option>
-                    <option value="en">English</option>
-                    <option value="de">Deutsch</option>
+                    <option value="en">MOD_SAATPILOT_SYNONYMS_LANG_EN</option>
+                    <option value="de">MOD_SAATPILOT_SYNONYMS_LANG_DE</option>
+                    <option value="fr">MOD_SAATPILOT_SYNONYMS_LANG_FR</option>
+                    <option value="es">MOD_SAATPILOT_SYNONYMS_LANG_ES</option>
+                    <option value="it">MOD_SAATPILOT_SYNONYMS_LANG_IT</option>
+                    <option value="nl">MOD_SAATPILOT_SYNONYMS_LANG_NL</option>
                 </field>
                 <field name="limit" type="number" label="MOD_SAATPILOT_SYNONYMS_FIELD_LIMIT_LABEL" description="MOD_SAATPILOT_SYNONYMS_FIELD_LIMIT_DESC" default="0" min="0" max="500" filter="integer" />
             </fieldset>

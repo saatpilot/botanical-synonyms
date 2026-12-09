@@ -5,10 +5,11 @@ qgisMaximumVersion=4.99
 supportsQt6=True
 description=Look up the accepted name, family, synonyms (Catalogue of Life) and English common names (GBIF) of scientific plant names.
 about=Type a scientific plant name (e.g. Nepeta cataria) or take it from an attribute of the selected feature of the active vector layer (e.g. a vegetation survey, tree cadastre or habitat mapping layer). The plugin shows the accepted name, taxonomic status, family, all known synonyms from the Catalogue of Life and English common names from GBIF, with links to both sources. Only the looked-up name is sent to api.catalogueoflife.org and api.gbif.org, using the QGIS network settings. No API key needed. Made by SaatPilot, online seed shop from Germany (https://www.saatpilot.de). Also available as a browser extension, LibreOffice extension and Python package.
-version=1.0.0
+version=1.1.0
 author=SaatPilot
 email=info@saatpilot.de
-changelog=1.0.0 - First release.
+changelog=1.1.0 - Interface in English, German, French, Spanish, Italian and Dutch (English fallback). Catalogue of Life citation link updated.
+    1.0.0 - First release.
 tags=botany,plants,taxonomy,species,vegetation,biodiversity,gbif,ecology
 homepage=https://www.saatpilot.de
 repository=https://github.com/saatpilot/botanical-synonyms/tree/main/qgis

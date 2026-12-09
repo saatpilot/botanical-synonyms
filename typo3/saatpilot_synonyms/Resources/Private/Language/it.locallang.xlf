@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="it" datatype="plaintext" original="locallang.xlf" product-name="saatpilot_synonyms">
+        <body>
+            <trans-unit id="plugin.title"><source>Botanical synonyms lookup (SaatPilot)</source><target>Ricerca di sinonimi botanici (SaatPilot)</target></trans-unit>
+            <trans-unit id="plugin.description"><source>Search form for scientific plant names: accepted name, synonyms and English common names.</source><target>Modulo di ricerca per nomi scientifici di piante: nome accettato, sinonimi e nomi comuni inglesi.</target></trans-unit>
+            <trans-unit id="flexform.sheet"><source>Botanical synonyms</source><target>Sinonimi botanici</target></trans-unit>
+            <trans-unit id="flexform.mode"><source>What to show</source><target>Cosa mostrare</target></trans-unit>
+            <trans-unit id="flexform.mode.both"><source>Synonyms and English common names</source><target>Sinonimi e nomi comuni inglesi</target></trans-unit>
+            <trans-unit id="flexform.mode.synonyms"><source>Synonyms only</source><target>Solo sinonimi</target></trans-unit>
+            <trans-unit id="flexform.mode.vernacular"><source>English common names only</source><target>Solo nomi comuni inglesi</target></trans-unit>
+            <trans-unit id="flexform.language"><source>Language of the result labels</source><target>Lingua delle etichette</target></trans-unit>
+            <trans-unit id="flexform.language.auto"><source>Automatic (site language)</source><target>Automatico (lingua del sito)</target></trans-unit>
+            <trans-unit id="flexform.language.en"><source>English</source><target>Inglese</target></trans-unit>
+            <trans-unit id="flexform.language.de"><source>German</source><target>Tedesco</target></trans-unit>
+            <trans-unit id="flexform.language.fr"><source>French</source><target>Francese</target></trans-unit>
+            <trans-unit id="flexform.language.es"><source>Spanish</source><target>Spagnolo</target></trans-unit>
+            <trans-unit id="flexform.language.it"><source>Italian</source><target>Italiano</target></trans-unit>
+            <trans-unit id="flexform.language.nl"><source>Dutch</source><target>Olandese</target></trans-unit>
+            <trans-unit id="flexform.limit"><source>Maximum number of synonyms</source><target>Numero massimo di sinonimi</target></trans-unit>
+            <trans-unit id="flexform.limit.description"><source>0 = show all</source><target>0 = mostra tutti</target></trans-unit>
+            <trans-unit id="flexform.name"><source>Fixed plant name (optional)</source><target>Nome di pianta fisso (facoltativo)</target></trans-unit>
+            <trans-unit id="flexform.name.description"><source>If set, the plugin shows this plant name directly instead of a search form.</source><target>Se impostato, il plugin mostra direttamente questo nome di pianta invece di un modulo di ricerca.</target></trans-unit>
+            <trans-unit id="form.label"><source>Scientific plant name</source><target>Nome scientifico della pianta</target></trans-unit>
+            <trans-unit id="form.placeholder"><source>e.g. Nepeta cataria</source><target>es. Nepeta cataria</target></trans-unit>
+            <trans-unit id="form.submit"><source>Look up</source><target>Cerca</target></trans-unit>
+            <trans-unit id="result.error"><source>The lookup failed because Catalogue of Life and GBIF could not be reached. Please try again later.</source><target>La ricerca non è riuscita perché Catalogue of Life e GBIF non erano raggiungibili. Riprova più tardi.</target></trans-unit>
+            <trans-unit id="result.again"><source>New search</source><target>Nuova ricerca</target></trans-unit>
+            <trans-unit id="result.empty"><source>Please enter a scientific plant name with at least 5 characters.</source><target>Inserire un nome scientifico di pianta di almeno 5 caratteri.</target></trans-unit>
+        </body>
+    </file>
+</xliff>

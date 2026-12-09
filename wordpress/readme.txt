@@ -4,7 +4,7 @@ Tags: botany, plants, gardening, taxonomy, glossary
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -27,7 +27,7 @@ Ideal for gardening blogs, seed shops, herb and plant databases, botanical garde
 * Automatic detection based on a built-in list of about 41,500 plant genera from the Catalogue of Life. Detection runs in the visitor's browser, no server load.
 * Shortcode `[saatpilot_plant name="Nepeta cataria"]catnip[/saatpilot_plant]` for manual markup, also when automatic markup is off.
 * Choose what the popover shows: synonyms, English common names or both. Visitors can switch inside the popover.
-* Popover in English or German (automatic by site language).
+* Popover in English, German, French, Spanish, Italian or Dutch (automatic by site language, English fallback).
 * Keyboard accessible (Tab, Enter, Escape).
 * No account, no API key, no tracking, no cookies. Lookups are cached in the visitor's browser for 30 days.
 
@@ -39,8 +39,8 @@ This plugin connects to two public, free biodiversity APIs to show plant informa
 
 **Catalogue of Life API** (api.catalogueoflife.org), operated by Catalogue of Life / Species 2000. It is used to match a plant name and to load its accepted name, status, family and synonyms.
 Data sent: only the plant name the visitor clicked (for example "Nepeta cataria"). The request is sent from the visitor's browser when the visitor clicks a marked plant name, so the visitor's IP address and browser user agent are visible to the service, as with any web request. Nothing is sent on page load.
-Terms of use: https://www.catalogueoflife.org/about/termsofuse
-Privacy policy: https://www.catalogueoflife.org/about/privacy
+How to cite (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): https://www.catalogueoflife.org/howto/cite
+Contact: https://www.catalogueoflife.org/howto/contact
 
 **GBIF API** (api.gbif.org), operated by the Global Biodiversity Information Facility. It is used to load English common (vernacular) names and as a fallback when a name is not in the Catalogue of Life.
 Data sent: only the plant name (or the GBIF id of that name) after a visitor clicks a marked plant name, from the visitor's browser, so the visitor's IP address and user agent are visible to GBIF.
@@ -85,10 +85,17 @@ Use the filter `spbs_auto_markup_enabled`, for example `add_filter( 'spbs_auto_m
 
 == Changelog ==
 
+= 1.1.0 =
+* Popover and settings in English, German, French, Spanish, Italian and Dutch. English is the fallback.
+* Catalogue of Life citation and contact links updated.
+
 = 1.0.0 =
 * First release.
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Adds French, Spanish, Italian and Dutch, and updates the Catalogue of Life links.
 
 = 1.0.0 =
 First release.

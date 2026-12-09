@@ -6,7 +6,7 @@ from qgis.core import QgsBlockingNetworkRequest
 from qgis.PyQt.QtCore import QUrl
 from qgis.PyQt.QtNetwork import QNetworkRequest
 
-USER_AGENT = b"QGIS saatpilot-botanical-synonyms/1.0 (+https://www.saatpilot.de)"
+USER_AGENT = b"QGIS saatpilot-botanical-synonyms/1.1 (+https://www.saatpilot.de)"
 
 
 def _no_error():
@@ -15,6 +15,8 @@ def _no_error():
 
 
 def qgis_fetch(url):
+    if not isinstance(url, str) or not url.startswith("https://"):
+        raise RuntimeError("Refusing a non-HTTPS URL")
     request = QNetworkRequest(QUrl(url))
     request.setRawHeader(b"User-Agent", USER_AGENT)
     request.setRawHeader(b"Accept", b"application/json")

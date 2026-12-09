@@ -3,7 +3,7 @@
  * Plugin Name:       SaatPilot Botanical Synonyms
  * Plugin URI:        https://github.com/saatpilot/botanical-synonyms
  * Description:       Detects scientific plant names in your posts and shows the accepted name, family, all known synonyms (Catalogue of Life) or English common names (GBIF) in a small popover. Includes the [saatpilot_plant] shortcode.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            SaatPilot
@@ -11,13 +11,22 @@
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       saatpilot-botanical-synonyms
+ * Domain Path:       /languages
  *
  * @package SaatPilot_Botanical_Synonyms
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'SPBS_VERSION', '1.0.0' );
+/**
+ * Load translations. English strings in the source are the fallback.
+ */
+function spbs_load_textdomain() {
+	load_plugin_textdomain( 'saatpilot-botanical-synonyms', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+}
+add_action( 'init', 'spbs_load_textdomain' );
+
+define( 'SPBS_VERSION', '1.1.0' );
 define( 'SPBS_OPTION', 'spbs_settings' );
 define( 'SPBS_URL', plugin_dir_url( __FILE__ ) );
 
@@ -56,7 +65,7 @@ function spbs_sanitize_settings( $input ) {
 	$input    = is_array( $input ) ? $input : array();
 	$defaults = spbs_default_settings();
 	$modes    = array( 'synonyms', 'vernacular', 'both' );
-	$langs    = array( 'auto', 'de', 'en' );
+	$langs    = array( 'auto', 'en', 'de', 'fr', 'es', 'it', 'nl' );
 	$selector = isset( $input['selector'] ) ? sanitize_text_field( wp_unslash( $input['selector'] ) ) : $defaults['selector'];
 	$selector = preg_replace( '/[^A-Za-z0-9_\-\.#,:\s\[\]="\'>~+*()]/', '', $selector );
 	return array(
@@ -206,8 +215,12 @@ function spbs_render_settings_page() {
 	);
 	$langs = array(
 		'auto' => __( 'Automatic (site language)', 'saatpilot-botanical-synonyms' ),
-		'de'   => __( 'German', 'saatpilot-botanical-synonyms' ),
 		'en'   => __( 'English', 'saatpilot-botanical-synonyms' ),
+		'de'   => __( 'German', 'saatpilot-botanical-synonyms' ),
+		'fr'   => __( 'French', 'saatpilot-botanical-synonyms' ),
+		'es'   => __( 'Spanish', 'saatpilot-botanical-synonyms' ),
+		'it'   => __( 'Italian', 'saatpilot-botanical-synonyms' ),
+		'nl'   => __( 'Dutch', 'saatpilot-botanical-synonyms' ),
 	);
 	?>
 	<div class="wrap">

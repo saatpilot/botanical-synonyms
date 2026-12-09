@@ -200,12 +200,14 @@ test("cache keys and settings ignore bad values", () => {
 
   const settings = normalizeSettings({
     displayMode: "nope",
-    language: "fr",
+    language: "pl",
     highlightEnabled: false,
     disabledSites: [" https://Saatpilot.de/shop ", "not a host", "example.com"],
   });
   assert.equal(settings.displayMode, "synonyms");
-  assert.equal(settings.language, "de");
+  assert.equal(settings.language, "en");
+  assert.equal(normalizeSettings({ language: "fr" }).language, "fr");
+  assert.equal(normalizeSettings({ language: "nl" }).language, "nl");
   assert.equal(settings.highlightEnabled, false);
   assert.deepEqual(settings.disabledSites, ["saatpilot.de", "example.com"]);
   assert.equal(normalizeHost("localhost"), "localhost");

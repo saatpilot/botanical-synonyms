@@ -1,10 +1,242 @@
 {
   "extName": {
     "message": "SaatPilot botanical synonyms",
-    "description": "Extension name."
+    "description": "extName"
   },
   "extDescription": {
     "message": "Detects scientific plant names and shows synonyms and English common names.",
-    "description": "Short description shown in the browser."
+    "description": "extDescription"
+  },
+  "popupTitle": {
+    "message": "SaatPilot",
+    "description": "popupTitle"
+  },
+  "popupBlurb": {
+    "message": "Detect scientific plant names on the page.",
+    "description": "popupBlurb"
+  },
+  "highlight": {
+    "message": "Highlighting",
+    "description": "highlight"
+  },
+  "highlightOn": {
+    "message": "Highlighting is on",
+    "description": "highlightOn"
+  },
+  "highlightOff": {
+    "message": "Highlighting is off",
+    "description": "highlightOff"
+  },
+  "thisSite": {
+    "message": "This website",
+    "description": "thisSite"
+  },
+  "disableSite": {
+    "message": "Hide on this site",
+    "description": "disableSite"
+  },
+  "enableSite": {
+    "message": "Highlight this site again",
+    "description": "enableSite"
+  },
+  "siteUnavailable": {
+    "message": "Not available on this page.",
+    "description": "siteUnavailable"
+  },
+  "openOptions": {
+    "message": "Settings",
+    "description": "openOptions"
+  },
+  "optionsTitle": {
+    "message": "Settings",
+    "description": "optionsTitle"
+  },
+  "optionsIntro": {
+    "message": "SaatPilot detects scientific plant names locally. A click is what asks Catalogue of Life for synonyms and GBIF for English common names. There is no tracking.",
+    "description": "optionsIntro"
+  },
+  "language": {
+    "message": "Language",
+    "description": "language"
+  },
+  "german": {
+    "message": "German",
+    "description": "german"
+  },
+  "english": {
+    "message": "English",
+    "description": "english"
+  },
+  "french": {
+    "message": "French",
+    "description": "french"
+  },
+  "spanish": {
+    "message": "Spanish",
+    "description": "spanish"
+  },
+  "italian": {
+    "message": "Italian",
+    "description": "italian"
+  },
+  "dutch": {
+    "message": "Dutch",
+    "description": "dutch"
+  },
+  "displayMode": {
+    "message": "Popover contents",
+    "description": "displayMode"
+  },
+  "synonyms": {
+    "message": "Synonyms",
+    "description": "synonyms"
+  },
+  "englishNames": {
+    "message": "English names",
+    "description": "englishNames"
+  },
+  "both": {
+    "message": "Both",
+    "description": "both"
+  },
+  "highlightEnabled": {
+    "message": "Highlight names on web pages",
+    "description": "highlightEnabled"
+  },
+  "disabledSites": {
+    "message": "Sites without highlighting",
+    "description": "disabledSites"
+  },
+  "disabledSitesHelp": {
+    "message": "Hostname exactly as shown in the address bar, for example saatpilot.de.",
+    "description": "disabledSitesHelp"
+  },
+  "addSite": {
+    "message": "Add",
+    "description": "addSite"
+  },
+  "remove": {
+    "message": "Remove",
+    "description": "remove"
+  },
+  "invalidHost": {
+    "message": "That is not a hostname.",
+    "description": "invalidHost"
+  },
+  "emptySites": {
+    "message": "No sites excluded.",
+    "description": "emptySites"
+  },
+  "save": {
+    "message": "Save",
+    "description": "save"
+  },
+  "saved": {
+    "message": "Saved.",
+    "description": "saved"
+  },
+  "close": {
+    "message": "Close",
+    "description": "close"
+  },
+  "loading": {
+    "message": "Loading …",
+    "description": "loading"
+  },
+  "notFound": {
+    "message": "No plant record in Catalogue of Life or GBIF.",
+    "description": "notFound"
+  },
+  "networkError": {
+    "message": "The sources are unreachable right now. Try again later.",
+    "description": "networkError"
+  },
+  "acceptedName": {
+    "message": "Accepted name",
+    "description": "acceptedName"
+  },
+  "synonymOf": {
+    "message": "Synonym of",
+    "description": "synonymOf"
+  },
+  "statusLabel": {
+    "message": "Status",
+    "description": "statusLabel"
+  },
+  "statusAccepted": {
+    "message": "accepted",
+    "description": "statusAccepted"
+  },
+  "statusProvisional": {
+    "message": "provisionally accepted",
+    "description": "statusProvisional"
+  },
+  "statusSynonym": {
+    "message": "synonym",
+    "description": "statusSynonym"
+  },
+  "statusAmbiguous": {
+    "message": "ambiguous synonym",
+    "description": "statusAmbiguous"
+  },
+  "family": {
+    "message": "Family",
+    "description": "family"
+  },
+  "noSynonyms": {
+    "message": "No synonyms on record.",
+    "description": "noSynonyms"
+  },
+  "noEnglish": {
+    "message": "No English common names in GBIF.",
+    "description": "noEnglish"
+  },
+  "homotypicTitle": {
+    "message": "Homotypic synonym (same type)",
+    "description": "homotypicTitle"
+  },
+  "sourceCol": {
+    "message": "Catalogue of Life record",
+    "description": "sourceCol"
+  },
+  "sourceGbif": {
+    "message": "GBIF record",
+    "description": "sourceGbif"
+  },
+  "countSynonyms": {
+    "message": "$COUNT$ synonyms",
+    "description": "countSynonyms",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "countNames": {
+    "message": "$COUNT$ English names",
+    "description": "countNames",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "menuToggleHighlight": {
+    "message": "Toggle highlighting (everywhere)",
+    "description": "menuToggleHighlight"
+  },
+  "menuToggleSite": {
+    "message": "Toggle on this website",
+    "description": "menuToggleSite"
+  },
+  "menuCycleDisplay": {
+    "message": "Display: synonyms / English / both",
+    "description": "menuCycleDisplay"
+  },
+  "menuCycleLanguage": {
+    "message": "Cycle interface language",
+    "description": "menuCycleLanguage"
   }
 }

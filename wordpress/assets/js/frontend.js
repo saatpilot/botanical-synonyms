@@ -17,10 +17,12 @@ var SaatPilotWPExt = (function () {
     return null;
   }
 
+  var SUPPORTED_LANG = { en: 1, de: 1, fr: 1, es: 1, it: 1, nl: 1 };
+
   function language() {
-    if (config.language === "de" || config.language === "en") return config.language;
-    var lang = String(document.documentElement.lang || navigator.language || "en").toLowerCase();
-    return lang.indexOf("de") === 0 ? "de" : "en";
+    if (SUPPORTED_LANG[config.language]) return config.language;
+    var lang = String(document.documentElement.lang || navigator.language || "en").toLowerCase().replace("_", "-").slice(0, 2);
+    return SUPPORTED_LANG[lang] ? lang : "en";
   }
 
   function siteSettings() {

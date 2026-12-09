@@ -1,8 +1,8 @@
 {
   "name": "botanical-synonyms",
-  "displayName": "SaatPilot Botanical Synonyms",
-  "description": "Look up and replace botanical synonyms, accepted names and English common names of scientific plant names (Catalogue of Life, GBIF) right in the editor.",
-  "version": "1.0.0",
+  "displayName": "%displayName%",
+  "description": "%description%",
+  "version": "1.1.0",
   "publisher": "saatpilot",
   "license": "MIT",
   "author": {
@@ -54,27 +54,27 @@
     "commands": [
       {
         "command": "saatpilot.lookup",
-        "title": "Look up botanical synonyms",
+        "title": "%cmd.lookup%",
         "category": "SaatPilot"
       },
       {
         "command": "saatpilot.replaceWithAccepted",
-        "title": "Replace plant name with accepted name",
+        "title": "%cmd.replace%",
         "category": "SaatPilot"
       },
       {
         "command": "saatpilot.listPlantNames",
-        "title": "List plant names in this document",
+        "title": "%cmd.list%",
         "category": "SaatPilot"
       },
       {
         "command": "saatpilot.showReport",
-        "title": "Show synonym report for plant name",
+        "title": "%cmd.report%",
         "category": "SaatPilot"
       },
       {
         "command": "saatpilot.openWebsite",
-        "title": "Open saatpilot.de",
+        "title": "%cmd.website%",
         "category": "SaatPilot"
       }
     ],
@@ -101,22 +101,26 @@
       ]
     },
     "configuration": {
-      "title": "SaatPilot Botanical Synonyms",
+      "title": "%config.title%",
       "properties": {
         "saatpilot.language": {
           "type": "string",
           "enum": [
             "auto",
             "en",
-            "de"
+            "de",
+            "fr",
+            "es",
+            "it",
+            "nl"
           ],
           "default": "auto",
-          "description": "Language of labels and messages (auto follows the VS Code display language)."
+          "description": "%config.language%"
         },
         "saatpilot.replacement.includeAuthor": {
           "type": "boolean",
           "default": false,
-          "description": "Include the author citation (e.g. \"L.\") when replacing a plant name."
+          "description": "%config.author%"
         }
       }
     }

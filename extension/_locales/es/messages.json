@@ -1,0 +1,242 @@
+{
+  "extName": {
+    "message": "SaatPilot sinónimos botánicos",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Detecta nombres científicos de plantas y muestra sinónimos y nombres comunes en inglés.",
+    "description": "extDescription"
+  },
+  "popupTitle": {
+    "message": "SaatPilot",
+    "description": "popupTitle"
+  },
+  "popupBlurb": {
+    "message": "Detectar nombres científicos de plantas en la página.",
+    "description": "popupBlurb"
+  },
+  "highlight": {
+    "message": "Resaltado",
+    "description": "highlight"
+  },
+  "highlightOn": {
+    "message": "El resaltado está activado",
+    "description": "highlightOn"
+  },
+  "highlightOff": {
+    "message": "El resaltado está desactivado",
+    "description": "highlightOff"
+  },
+  "thisSite": {
+    "message": "Este sitio web",
+    "description": "thisSite"
+  },
+  "disableSite": {
+    "message": "Ocultar en este sitio",
+    "description": "disableSite"
+  },
+  "enableSite": {
+    "message": "Volver a resaltar este sitio",
+    "description": "enableSite"
+  },
+  "siteUnavailable": {
+    "message": "No disponible en esta página.",
+    "description": "siteUnavailable"
+  },
+  "openOptions": {
+    "message": "Ajustes",
+    "description": "openOptions"
+  },
+  "optionsTitle": {
+    "message": "Ajustes",
+    "description": "optionsTitle"
+  },
+  "optionsIntro": {
+    "message": "SaatPilot reconoce los nombres científicos de plantas en local. Un clic consulta el Catalogue of Life para los sinónimos y GBIF para los nombres comunes en inglés. No hay seguimiento.",
+    "description": "optionsIntro"
+  },
+  "language": {
+    "message": "Idioma",
+    "description": "language"
+  },
+  "german": {
+    "message": "Alemán",
+    "description": "german"
+  },
+  "english": {
+    "message": "Inglés",
+    "description": "english"
+  },
+  "french": {
+    "message": "Francés",
+    "description": "french"
+  },
+  "spanish": {
+    "message": "Español",
+    "description": "spanish"
+  },
+  "italian": {
+    "message": "Italiano",
+    "description": "italian"
+  },
+  "dutch": {
+    "message": "Neerlandés",
+    "description": "dutch"
+  },
+  "displayMode": {
+    "message": "Contenido del recuadro",
+    "description": "displayMode"
+  },
+  "synonyms": {
+    "message": "Sinónimos",
+    "description": "synonyms"
+  },
+  "englishNames": {
+    "message": "Nombres en inglés",
+    "description": "englishNames"
+  },
+  "both": {
+    "message": "Ambos",
+    "description": "both"
+  },
+  "highlightEnabled": {
+    "message": "Resaltar los nombres en las páginas web",
+    "description": "highlightEnabled"
+  },
+  "disabledSites": {
+    "message": "Sitios sin resaltado",
+    "description": "disabledSites"
+  },
+  "disabledSitesHelp": {
+    "message": "Nombre de host tal como aparece en la barra de direcciones, por ejemplo saatpilot.de.",
+    "description": "disabledSitesHelp"
+  },
+  "addSite": {
+    "message": "Añadir",
+    "description": "addSite"
+  },
+  "remove": {
+    "message": "Quitar",
+    "description": "remove"
+  },
+  "invalidHost": {
+    "message": "Eso no es un nombre de host.",
+    "description": "invalidHost"
+  },
+  "emptySites": {
+    "message": "Ningún sitio excluido.",
+    "description": "emptySites"
+  },
+  "save": {
+    "message": "Guardar",
+    "description": "save"
+  },
+  "saved": {
+    "message": "Guardado.",
+    "description": "saved"
+  },
+  "close": {
+    "message": "Cerrar",
+    "description": "close"
+  },
+  "loading": {
+    "message": "Cargando …",
+    "description": "loading"
+  },
+  "notFound": {
+    "message": "No hay registro vegetal en Catalogue of Life ni en GBIF.",
+    "description": "notFound"
+  },
+  "networkError": {
+    "message": "Las fuentes no están disponibles ahora. Inténtelo más tarde.",
+    "description": "networkError"
+  },
+  "acceptedName": {
+    "message": "Nombre aceptado",
+    "description": "acceptedName"
+  },
+  "synonymOf": {
+    "message": "Sinónimo de",
+    "description": "synonymOf"
+  },
+  "statusLabel": {
+    "message": "Estado",
+    "description": "statusLabel"
+  },
+  "statusAccepted": {
+    "message": "aceptado",
+    "description": "statusAccepted"
+  },
+  "statusProvisional": {
+    "message": "provisionalmente aceptado",
+    "description": "statusProvisional"
+  },
+  "statusSynonym": {
+    "message": "sinónimo",
+    "description": "statusSynonym"
+  },
+  "statusAmbiguous": {
+    "message": "sinónimo ambiguo",
+    "description": "statusAmbiguous"
+  },
+  "family": {
+    "message": "Familia",
+    "description": "family"
+  },
+  "noSynonyms": {
+    "message": "No hay sinónimos registrados.",
+    "description": "noSynonyms"
+  },
+  "noEnglish": {
+    "message": "No hay nombres comunes en inglés en GBIF.",
+    "description": "noEnglish"
+  },
+  "homotypicTitle": {
+    "message": "Sinónimo homotípico (mismo tipo)",
+    "description": "homotypicTitle"
+  },
+  "sourceCol": {
+    "message": "Ficha de Catalogue of Life",
+    "description": "sourceCol"
+  },
+  "sourceGbif": {
+    "message": "Ficha de GBIF",
+    "description": "sourceGbif"
+  },
+  "countSynonyms": {
+    "message": "$COUNT$ sinónimos",
+    "description": "countSynonyms",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "countNames": {
+    "message": "$COUNT$ nombres en inglés",
+    "description": "countNames",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "menuToggleHighlight": {
+    "message": "Activar o desactivar el resaltado (en todas partes)",
+    "description": "menuToggleHighlight"
+  },
+  "menuToggleSite": {
+    "message": "Activar o desactivar en este sitio",
+    "description": "menuToggleSite"
+  },
+  "menuCycleDisplay": {
+    "message": "Vista: sinónimos / inglés / ambos",
+    "description": "menuCycleDisplay"
+  },
+  "menuCycleLanguage": {
+    "message": "Cambiar el idioma de la interfaz",
+    "description": "menuCycleLanguage"
+  }
+}

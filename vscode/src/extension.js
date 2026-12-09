@@ -7,6 +7,7 @@ import { lookupTaxon, normalizeQueryName } from "./api.js";
 import { findPlantNames } from "./detect.js";
 import { formatRecord } from "./format.js";
 import { buildPickItems, nameFromPosition } from "./core.js";
+import { normalizeLang, uiText } from "./i18n.js";
 
 const CACHE_TTL_MS = 6 * 60 * 60 * 1000;
 
@@ -21,11 +22,8 @@ export function activate(context) {
     return genera;
   };
   const config = () => vscode.workspace.getConfiguration("saatpilot");
-  const language = () => {
-    const setting = config().get("language", "auto");
-    if (setting === "de" || setting === "en") return setting;
-    return vscode.env.language && vscode.env.language.startsWith("de") ? "de" : "en";
-  };
+  const language = () => normalizeLang(config().get("language", "auto"), vscode.env.language);
+  const text = () => uiText(language());
 
   async function lookup(name) {
     const key = normalizeQueryName(name).toLowerCase();
@@ -58,11 +56,7 @@ export function activate(context) {
   }
 
   function reportError(error) {
-    vscode.window.showErrorMessage(
-      language() === "de"
-        ? `Abfrage fehlgeschlagen (${error.message}). Catalogue of Life und GBIF waren nicht erreichbar.`
-        : `Lookup failed (${error.message}). Catalogue of Life and GBIF could not be reached.`
-    );
+    vscode.window.showErrorMessage(text().lookupFailed.replace("{message}", error.message));
   }
 
   async function runLookup() {
@@ -72,7 +66,7 @@ export function activate(context) {
     if (!name) {
       name = (await vscode.window.showInputBox({
         title: "SaatPilot botanical synonyms",
-        prompt: language() === "de" ? "Wissenschaftlicher Pflanzenname" : "Scientific plant name",
+        prompt: text().promptName,
         placeHolder: "Nepeta cataria",
       })) || "";
       found = null;
@@ -92,7 +86,7 @@ export function activate(context) {
       .map((i) => (i.kind === "separator" ? { kind: vscode.QuickPickItemKind.Separator, label: i.label } : i));
     const picked = await vscode.window.showQuickPick(items, {
       title: `${record.acceptedName}`,
-      placeHolder: language() === "de" ? "Eintrag wählen: ersetzt den Namen im Text" : "Pick an entry: replaces the name in the text",
+      placeHolder: text().pickPlaceholder,
       matchOnDescription: true,
     });
     if (!picked) return;
@@ -108,7 +102,7 @@ export function activate(context) {
     const editor = vscode.window.activeTextEditor;
     const found = target(editor);
     if (!found) {
-      vscode.window.showInformationMessage(language() === "de" ? "Kein Pflanzenname an der Cursorposition gefunden." : "No plant name found at the cursor.");
+      vscode.window.showInformationMessage(text().noCursor);
       return;
     }
     let record;
@@ -133,17 +127,17 @@ export function activate(context) {
     const text = editor.document.getText();
     const matches = findPlantNames(text, loadGenera());
     if (!matches.length) {
-      vscode.window.showInformationMessage(language() === "de" ? "Keine Pflanzennamen im Dokument gefunden." : "No plant names found in this document.");
+      vscode.window.showInformationMessage(text().noneInDoc);
       return;
     }
     const items = matches.map((m) => ({
       label: m.lookupName,
       description: m.displayName !== m.lookupName ? m.displayName : "",
-      detail: `${language() === "de" ? "Zeile" : "Line"} ${editor.document.positionAt(m.start).line + 1}`,
+      detail: `${text().line} ${editor.document.positionAt(m.start).line + 1}`,
       match: m,
     }));
     const picked = await vscode.window.showQuickPick(items, {
-      title: language() === "de" ? "Pflanzennamen im Dokument" : "Plant names in this document",
+      title: text().namesInDoc,
       matchOnDescription: true,
     });
     if (!picked) return;
@@ -156,7 +150,7 @@ export function activate(context) {
   async function runShowReport() {
     const editor = vscode.window.activeTextEditor;
     const found = target(editor);
-    const name = found ? found.name : (await vscode.window.showInputBox({ prompt: "Scientific plant name", placeHolder: "Nepeta cataria" })) || "";
+    const name = found ? found.name : (await vscode.window.showInputBox({ prompt: text().promptName, placeHolder: "Nepeta cataria" })) || "";
     if (!name.trim()) return;
     try {
       const record = await withRecord(name.trim());

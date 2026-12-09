@@ -1,5 +1,6 @@
 // Pure helpers (no vscode dependency) so they can be unit-tested.
 import { findPlantNames } from "./detect.js";
+import { normalizeLang, uiText } from "./i18n.js";
 
 /** Plain accepted name without author, e.g. "Nepeta cataria L." -> "Nepeta cataria". */
 export function plainName(label) {
@@ -36,10 +37,7 @@ export function nameFromPosition(lines, start, end, genera) {
 /** Build the entries of the result picker. */
 export function buildPickItems(record, options = {}) {
   const items = [];
-  const lang = options.lang === "de" ? "de" : "en";
-  const T = lang === "de"
-    ? { acc: "Akzeptierter Name", syn: "Synonyme", eng: "Englische Trivialnamen", src: "Quellen", replace: "Im Text ersetzen", copy: "In die Zwischenablage", open: "Im Browser öffnen", by: "SaatPilot – botanische Synonyme" }
-    : { acc: "Accepted name", syn: "Synonyms", eng: "English common names", src: "Sources", replace: "Replace in text", copy: "Copy to clipboard", open: "Open in browser", by: "SaatPilot botanical synonyms" };
+  const T = uiText(normalizeLang(options.lang, "en"));
   const includeAuthor = options.includeAuthor === true;
   items.push({ kind: "separator", label: T.acc });
   items.push({

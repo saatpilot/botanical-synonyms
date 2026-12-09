@@ -11,7 +11,7 @@ Source: https://github.com/saatpilot/botanical-synonyms
 from .api import LookupError_, lookup_taxon, normalize_query_name
 from .detect import find_plant_names, load_genera
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 HOMEPAGE = "https://www.saatpilot.de"
 SOURCE = "https://github.com/saatpilot/botanical-synonyms"
 

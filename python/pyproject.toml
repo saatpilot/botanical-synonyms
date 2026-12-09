@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "saatpilot-botanical-synonyms"
-version = "1.0.0"
+version = "1.1.0"
 description = "Botanical synonyms (Catalogue of Life) and English common names (GBIF) for scientific plant names, plus plant-name detection in text. By SaatPilot."
 readme = "README.md"
 requires-python = ">=3.8"
@@ -19,6 +19,10 @@ classifiers = [
   "Intended Audience :: Education",
   "Natural Language :: English",
   "Natural Language :: German",
+  "Natural Language :: French",
+  "Natural Language :: Spanish",
+  "Natural Language :: Italian",
+  "Natural Language :: Dutch",
   "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
   "Topic :: Scientific/Engineering :: Bio-Informatics",

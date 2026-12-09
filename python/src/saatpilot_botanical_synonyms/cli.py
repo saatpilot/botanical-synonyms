@@ -20,7 +20,7 @@ def main(argv=None) -> int:
     )
     parser.add_argument("names", nargs="*", help='scientific plant names, e.g. "Nepeta cataria"')
     parser.add_argument("-m", "--mode", choices=["synonyms", "vernacular", "both"], default="both")
-    parser.add_argument("-l", "--lang", choices=["en", "de"], default="en", help="output labels language")
+    parser.add_argument("-l", "--lang", choices=["en", "de", "fr", "es", "it", "nl"], default="en", help="output label language (unknown codes fall back to English)")
     parser.add_argument("--json", action="store_true", help="print raw JSON records")
     parser.add_argument("--find", metavar="FILE", help="detect plant names in a text file ('-' for stdin)")
     parser.add_argument("--lookup-found", action="store_true", help="with --find: also look up every detected name")

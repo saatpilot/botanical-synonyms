@@ -7,10 +7,23 @@
     displayMode: "synonyms",
     highlightEnabled: true,
     disabledSites: [],
-    language: "de",
+    language: "en",
   };
   const MODES = ["synonyms", "vernacular", "both"];
-  const LANGUAGES = ["de", "en"];
+  const LANGUAGES = ["en", "de", "fr", "es", "it", "nl"];
+  const LANGUAGE_LABEL_KEYS = {
+    en: "english",
+    de: "german",
+    fr: "french",
+    es: "spanish",
+    it: "italian",
+    nl: "dutch",
+  };
+
+  function preferredLanguage(uiLanguage) {
+    const code = String(uiLanguage || "en").toLowerCase().replace("_", "-").split("-")[0];
+    return LANGUAGES.includes(code) ? code : "en";
+  }
 
   function normalizeHost(value) {
     if (typeof value !== "string") return "";
@@ -44,5 +57,14 @@
     return normalizeSettings(settings).disabledSites.includes(host);
   }
 
-  return { DEFAULT_SETTINGS, MODES, LANGUAGES, normalizeHost, normalizeSettings, siteDisabled };
+  return {
+    DEFAULT_SETTINGS,
+    MODES,
+    LANGUAGES,
+    LANGUAGE_LABEL_KEYS,
+    preferredLanguage,
+    normalizeHost,
+    normalizeSettings,
+    siteDisabled,
+  };
 });

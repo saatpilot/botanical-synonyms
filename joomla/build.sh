@@ -2,7 +2,7 @@
 # Builds the installable Joomla module zip (bundles the PHP library in lib/).
 set -eu
 cd "$(dirname "$0")"
-CORE=../packagist
+CORE=../php
 SRC=mod_saatpilot_synonyms
 rm -rf "$SRC/lib" && mkdir -p "$SRC/lib/botanical-synonyms"
 cp -r "$CORE/src" "$CORE/data" "$CORE/LICENSE" "$SRC/lib/botanical-synonyms/"

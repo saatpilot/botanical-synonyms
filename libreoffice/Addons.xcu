@@ -10,7 +10,7 @@
           <node oor:name="MenuItems">
             <node oor:name="M1" oor:op="replace">
               <prop oor:name="URL"><value>service:de.saatpilot.BotanicalSynonyms?show</value></prop>
-              <prop oor:name="Title"><value xml:lang="en-US">Botanical Synonyms (SaatPilot)</value><value xml:lang="de">Botanische Synonyme (SaatPilot)</value></prop>
+              <prop oor:name="Title"><value xml:lang="en-US">Botanical Synonyms (SaatPilot)</value><value xml:lang="de">Botanische Synonyme (SaatPilot)</value><value xml:lang="fr">Synonymes botaniques (SaatPilot)</value><value xml:lang="es">Sinónimos botánicos (SaatPilot)</value><value xml:lang="it">Sinonimi botanici (SaatPilot)</value><value xml:lang="nl">Botanische synoniemen (SaatPilot)</value></prop>
               <prop oor:name="Target"><value>_self</value></prop>
               <prop oor:name="Context"><value>com.sun.star.text.TextDocument,com.sun.star.sheet.SpreadsheetDocument,com.sun.star.presentation.PresentationDocument,com.sun.star.drawing.DrawingDocument</value></prop>
             </node>

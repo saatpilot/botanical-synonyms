@@ -11,6 +11,7 @@ use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
 use Drupal\Core\StringTranslation\TranslatableMarkup;
 use Drupal\saatpilot_synonyms\Form\LookupForm;
 use Drupal\saatpilot_synonyms\Service\LookupService;
+use SaatPilot\BotanicalSynonyms\Formatter;
 use SaatPilot\BotanicalSynonyms\LookupException;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 
@@ -105,6 +106,10 @@ class SynonymsLookupBlock extends BlockBase implements ContainerFactoryPluginInt
         'auto' => $this->t('Automatic (interface language)'),
         'en' => $this->t('English'),
         'de' => $this->t('German'),
+        'fr' => $this->t('French'),
+        'es' => $this->t('Spanish'),
+        'it' => $this->t('Italian'),
+        'nl' => $this->t('Dutch'),
       ],
       '#default_value' => $this->configuration['language'],
     ];
@@ -135,7 +140,7 @@ class SynonymsLookupBlock extends BlockBase implements ContainerFactoryPluginInt
   public function build() {
     $language = $this->configuration['language'];
     if ($language === 'auto') {
-      $language = $this->languageManager->getCurrentLanguage()->getId() === 'de' ? 'de' : 'en';
+      $language = Formatter::normalizeLang($this->languageManager->getCurrentLanguage()->getId());
     }
     $name = $this->configuration['name'];
     if ($name !== '') {

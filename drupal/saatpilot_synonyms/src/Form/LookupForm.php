@@ -7,6 +7,7 @@ use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Language\LanguageManagerInterface;
 use Drupal\saatpilot_synonyms\Service\LookupService;
 use Symfony\Component\DependencyInjection\ContainerInterface;
+use SaatPilot\BotanicalSynonyms\Formatter;
 use SaatPilot\BotanicalSynonyms\LookupException;
 
 /**
@@ -96,7 +97,7 @@ class LookupForm extends FormBase {
     $settings = $form_state->get('saatpilot_settings') ?: [];
     $language = $settings['language'] ?? 'auto';
     if ($language === 'auto') {
-      $language = $this->languageManager->getCurrentLanguage()->getId() === 'de' ? 'de' : 'en';
+      $language = Formatter::normalizeLang($this->languageManager->getCurrentLanguage()->getId());
     }
     try {
       $record = $this->lookup->lookup(trim((string) $form_state->getValue('name')));

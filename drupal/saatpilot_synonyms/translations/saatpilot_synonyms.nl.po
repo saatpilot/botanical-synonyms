@@ -1,0 +1,84 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: SaatPilot botanical synonyms 1.1.0\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Scientific plant name"
+msgstr "Wetenschappelijke plantennaam"
+
+msgid "e.g. Nepeta cataria"
+msgstr "bijv. Nepeta cataria"
+
+msgid "Look up"
+msgstr "Opzoeken"
+
+msgid "Fixed plant name (optional)"
+msgstr "Vaste plantennaam (optioneel)"
+
+msgid "If set, the block shows this plant name directly instead of a search form."
+msgstr "Als dit is ingevuld, toont het blok deze plantennaam direct in plaats van een zoekformulier."
+
+msgid "What to show"
+msgstr "Wat tonen"
+
+msgid "Synonyms and English common names"
+msgstr "Synoniemen en Engelse volksnamen"
+
+msgid "Synonyms only"
+msgstr "Alleen synoniemen"
+
+msgid "English common names only"
+msgstr "Alleen Engelse volksnamen"
+
+msgid "Language of the result labels"
+msgstr "Taal van de labels"
+
+msgid "Automatic (interface language)"
+msgstr "Automatisch (interfacetaal)"
+
+msgid "English"
+msgstr "Engels"
+
+msgid "German"
+msgstr "Duits"
+
+msgid "French"
+msgstr "Frans"
+
+msgid "Spanish"
+msgstr "Spaans"
+
+msgid "Italian"
+msgstr "Italiaans"
+
+msgid "Dutch"
+msgstr "Nederlands"
+
+msgid "Maximum number of synonyms"
+msgstr "Maximaal aantal synoniemen"
+
+msgid "0 shows all synonyms."
+msgstr "0 toont alle synoniemen."
+
+msgid "Botanical synonyms lookup (SaatPilot)"
+msgstr "Opzoeken van botanische synoniemen (SaatPilot)"
+
+msgid "SaatPilot"
+msgstr "SaatPilot"
+
+msgid "The lookup failed because Catalogue of Life and GBIF could not be reached. Please try again later."
+msgstr "De zoekopdracht is mislukt omdat Catalogue of Life en GBIF niet bereikbaar waren. Probeer het later opnieuw."
+
+msgid "Please enter a scientific plant name with at least 5 characters."
+msgstr "Voer een wetenschappelijke plantennaam van minstens 5 tekens in."
+
+msgid "Fixed plant name"
+msgstr "Vaste plantennaam"
+
+msgid "Botanical synonyms lookup block"
+msgstr "Blok voor botanische synoniemen"
+

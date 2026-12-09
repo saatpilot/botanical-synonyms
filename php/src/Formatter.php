@@ -13,28 +13,104 @@ final class Formatter
 
     public const LABELS = [
         'en' => [
-            'accepted' => 'Accepted name', 'status' => 'Status', 'family' => 'Family', 'matched' => 'Matched name',
-            'synonyms' => 'Synonyms', 'english' => 'English common names', 'none_syn' => 'No synonyms recorded.',
-            'none_en' => 'No English common names at GBIF.', 'not_found' => 'No plant entry in Catalogue of Life or GBIF.',
-            'sources' => 'Sources', 'by' => 'SaatPilot botanical synonyms',
+            'accepted' => 'Accepted name',
+            'status' => 'Status',
+            'family' => 'Family',
+            'matched' => 'Matched name',
+            'synonyms' => 'Synonyms',
+            'english' => 'English common names',
+            'none_syn' => 'No synonyms recorded.',
+            'none_en' => 'No English common names at GBIF.',
+            'not_found' => 'No plant entry in Catalogue of Life or GBIF.',
+            'sources' => 'Sources',
+            'by' => 'SaatPilot botanical synonyms',
         ],
         'de' => [
-            'accepted' => 'Akzeptierter Name', 'status' => 'Status', 'family' => 'Familie', 'matched' => 'Gefundener Name',
-            'synonyms' => 'Synonyme', 'english' => 'Englische Trivialnamen', 'none_syn' => 'Keine Synonyme verzeichnet.',
+            'accepted' => 'Akzeptierter Name',
+            'status' => 'Status',
+            'family' => 'Familie',
+            'matched' => 'Gefundener Name',
+            'synonyms' => 'Synonyme',
+            'english' => 'Englische Trivialnamen',
+            'none_syn' => 'Keine Synonyme verzeichnet.',
             'none_en' => 'Keine englischen Trivialnamen bei GBIF.',
             'not_found' => 'Kein Pflanzeneintrag im Catalogue of Life oder bei GBIF.',
-            'sources' => 'Quellen', 'by' => 'SaatPilot botanical synonyms',
+            'sources' => 'Quellen',
+            'by' => 'SaatPilot botanical synonyms',
+        ],
+        'fr' => [
+            'accepted' => 'Nom accepté',
+            'status' => 'Statut',
+            'family' => 'Famille',
+            'matched' => 'Nom correspondant',
+            'synonyms' => 'Synonymes',
+            'english' => 'Noms communs anglais',
+            'none_syn' => 'Aucun synonyme enregistré.',
+            'none_en' => 'Aucun nom commun anglais dans GBIF.',
+            'not_found' => 'Aucune entrée végétale dans le Catalogue of Life ni dans GBIF.',
+            'sources' => 'Sources',
+            'by' => 'SaatPilot botanical synonyms',
+        ],
+        'es' => [
+            'accepted' => 'Nombre aceptado',
+            'status' => 'Estado',
+            'family' => 'Familia',
+            'matched' => 'Nombre coincidente',
+            'synonyms' => 'Sinónimos',
+            'english' => 'Nombres comunes en inglés',
+            'none_syn' => 'No hay sinónimos registrados.',
+            'none_en' => 'No hay nombres comunes en inglés en GBIF.',
+            'not_found' => 'No hay ningún registro vegetal en Catalogue of Life ni en GBIF.',
+            'sources' => 'Fuentes',
+            'by' => 'SaatPilot botanical synonyms',
+        ],
+        'it' => [
+            'accepted' => 'Nome accettato',
+            'status' => 'Stato',
+            'family' => 'Famiglia',
+            'matched' => 'Nome corrispondente',
+            'synonyms' => 'Sinonimi',
+            'english' => 'Nomi comuni inglesi',
+            'none_syn' => 'Nessun sinonimo registrato.',
+            'none_en' => 'Nessun nome comune inglese in GBIF.',
+            'not_found' => 'Nessuna voce vegetale in Catalogue of Life o in GBIF.',
+            'sources' => 'Fonti',
+            'by' => 'SaatPilot botanical synonyms',
+        ],
+        'nl' => [
+            'accepted' => 'Geaccepteerde naam',
+            'status' => 'Status',
+            'family' => 'Familie',
+            'matched' => 'Overeenkomende naam',
+            'synonyms' => 'Synoniemen',
+            'english' => 'Engelse volksnamen',
+            'none_syn' => 'Geen synoniemen geregistreerd.',
+            'none_en' => 'Geen Engelse volksnamen in GBIF.',
+            'not_found' => 'Geen plantenrecord in Catalogue of Life of GBIF.',
+            'sources' => 'Bronnen',
+            'by' => 'SaatPilot botanical synonyms',
         ],
     ];
+
 
     /**
      * Plain text. $mode is "synonyms", "vernacular" or "both". $limit 0 = all synonyms.
      *
      * @param array<string, mixed> $record
      */
+    /**
+     * Two-letter label language. Unknown codes, including Polish, fall back to English.
+     */
+    public static function normalizeLang(string $lang): string
+    {
+        $code = strtolower(substr(str_replace('_', '-', $lang), 0, 2));
+        return isset(self::LABELS[$code]) ? $code : 'en';
+    }
+
     public static function text(array $record, string $mode = 'both', string $lang = 'en', int $limit = 0): string
     {
-        $t = self::LABELS[$lang] ?? self::LABELS['en'];
+        $lang = self::normalizeLang($lang);
+        $t = self::LABELS[$lang];
         $by = $t['by'] . ' - ' . self::HOMEPAGE;
         if (empty($record['found'])) {
             return ($record['query'] ?? '') . "\n" . $t['not_found'] . "\n\n" . $by;
@@ -84,7 +160,8 @@ final class Formatter
      */
     public static function html(array $record, string $mode = 'both', string $lang = 'en', int $limit = 0): string
     {
-        $t = self::LABELS[$lang] ?? self::LABELS['en'];
+        $lang = self::normalizeLang($lang);
+        $t = self::LABELS[$lang];
         $e = static fn (mixed $value): string => htmlspecialchars((string)$value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
         $credit = '<p class="saatpilot-syn-credit"><a href="' . self::HOMEPAGE . '" rel="noopener" target="_blank">'
             . $e($t['by']) . '</a></p>';

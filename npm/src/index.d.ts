@@ -50,7 +50,7 @@ export type FetchLike = (
 
 export interface FormatOptions {
   mode?: "synonyms" | "vernacular" | "both";
-  lang?: "en" | "de";
+  lang?: "en" | "de" | "fr" | "es" | "it" | "nl";
   /** Maximum number of synonyms to print (0 = all). */
   limit?: number;
 }
