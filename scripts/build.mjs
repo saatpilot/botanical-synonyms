@@ -7,12 +7,12 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const source = path.join(root, "extension");
 const dist = path.join(root, "dist");
 
-function geckoManifest(manifest, { android = false, minVersion = "140.0", dataCollection = true } = {}) {
+function geckoManifest(manifest, { android = false, minVersion = "140.0", dataCollection = true, id = "botanical-synonyms@saatpilot.de" } = {}) {
   const copy = structuredClone(manifest);
   copy.background = { scripts: ["settings.js", "api.js", "background.js"] };
   copy.homepage_url = "https://www.saatpilot.de";
   const gecko = {
-    id: "botanical-synonyms@saatpilot.de",
+    id,
     strict_min_version: minVersion,
   };
   if (dataCollection) {
@@ -81,7 +81,7 @@ const targets = [
   ["edge", chromeManifest, "saatpilot-botanical-synonyms-edge.zip"],
   ["opera", chromeManifest, "saatpilot-botanical-synonyms-opera.zip"],
   ["firefox", geckoManifest(chromeManifest, { android: true, minVersion: "140.0" }), "saatpilot-botanical-synonyms-firefox.zip"],
-  ["thunderbird", geckoManifest(chromeManifest, { android: true, minVersion: "140.0", dataCollection: true }), "saatpilot-botanical-synonyms-thunderbird.xpi"],
+  ["thunderbird", geckoManifest(chromeManifest, { android: true, minVersion: "140.0", dataCollection: true, id: "botanical-synonyms-tb@saatpilot.de" }), "saatpilot-botanical-synonyms-thunderbird.xpi"],
   ["safari", chromeManifest, null],
 ];
 

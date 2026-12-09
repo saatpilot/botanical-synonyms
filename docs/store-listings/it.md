@@ -46,7 +46,7 @@ Condizioni di GBIF: https://www.gbif.org/terms
 | Microsoft Edge Add-ons | Same package and the same texts as Chrome. |
 | Opera add-ons | Same Chromium package and the same texts as Chrome. |
 | Firefox AMO | Summary + description. Add-on id `botanical-synonyms@saatpilot.de`. |
-| addons.thunderbird.net | Summary + description. English (`en`) is the default locale. |
+| addons.thunderbird.net | Summary + description. English (`en`) is the default locale. Add-on id `botanical-synonyms-tb@saatpilot.de`. |
 | WordPress.org | Plugin name and description. The readme.txt in the zip is the English source; paste this long text into a translated readme or the translation UI. |
 | Joomla Extensions Directory | Extension name and description. |
 | Drupal.org | Project description. |

@@ -33,7 +33,7 @@ Store listings are **pending review** until each store approves the package. The
 | Edge | — | Coming soon |
 | Brave | Use the Chrome package | Same Chromium build |
 
-Firefox 140 or newer is required, and Firefox for Android 142 or newer. The Firefox add-on id is `botanical-synonyms@saatpilot.de`.
+Firefox 140 or newer is required, and Firefox for Android 142 or newer. The Firefox add-on id is `botanical-synonyms@saatpilot.de`. The Thunderbird add-on id is `botanical-synonyms-tb@saatpilot.de`.
 
 ### Load an unpacked build
 
@@ -159,6 +159,12 @@ Do not upload a package until a person has reviewed the listing. This repository
 2. Submit `dist/saatpilot-botanical-synonyms-firefox.zip`.
 3. The extension id is `botanical-synonyms@saatpilot.de`.
 4. For the data-collection questions: page text is processed on the device; the scientific name is sent to Catalogue of Life and GBIF only after a click; results are cached in `storage.local`. The extension does not collect telemetry. The Firefox manifest sets `browser_specific_settings.gecko.data_collection_permissions.required` to `["none"]`, `strict_min_version` to `140.0`, and `gecko_android.strict_min_version` to `142.0`.
+
+### Thunderbird
+
+1. Sign in to [addons.thunderbird.net](https://addons.thunderbird.net/developers/).
+2. Submit `dist/saatpilot-botanical-synonyms-thunderbird.xpi` (also copied to `release/1.1.0/`).
+3. The add-on id is `botanical-synonyms-tb@saatpilot.de`. It is not the Firefox id.
 
 ### Opera
 

@@ -11,7 +11,7 @@ Checksums are in `SHA256SUMS` (paths relative to this directory).
 | `saatpilot-botanical-synonyms-opera-1.1.0.zip` | Opera add-ons. Same bytes as the Chrome zip. |
 | `saatpilot-botanical-synonyms-firefox-1.1.0.zip` | Firefox Add-ons (AMO). |
 | `saatpilot-botanical-synonyms-firefox-1.1.0.xpi` | Same Firefox package with an `.xpi` name. |
-| `saatpilot-botanical-synonyms-thunderbird-1.1.0.xpi` | addons.thunderbird.net. Same manifest as the Firefox package. |
+| `saatpilot-botanical-synonyms-thunderbird-1.1.0.xpi` | addons.thunderbird.net. Add-on id `botanical-synonyms-tb@saatpilot.de`. |
 | `saatpilot-botanical-synonyms-wordpress-1.1.0.zip` | WordPress.org plugin upload. |
 | `mod_saatpilot_synonyms-1.1.0.zip` | Joomla extension upload. |
 | `saatpilot_synonyms-drupal-1.1.0.zip` | Drupal module (also needs `saatpilot/botanical-synonyms` 1.1.0 from Packagist). |
