@@ -36,7 +36,7 @@ class Dispatcher extends AbstractModuleDispatcher
 
         $language = (string) $params->get('label_language', 'auto');
         if ($language === 'auto') {
-            $language = str_starts_with($this->getApplication()->getLanguage()->getTag(), 'de') ? 'de' : 'en';
+            $language = \SaatPilot\BotanicalSynonyms\Formatter::normalizeLang($this->getApplication()->getLanguage()->getTag());
         }
 
         $name = trim((string) $params->get('name', ''));

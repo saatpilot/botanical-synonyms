@@ -33,7 +33,7 @@ Store listings are **pending review** until each store approves the package. The
 | Edge | — | Coming soon |
 | Brave | Use the Chrome package | Same Chromium build |
 
-Firefox 140 or newer is required, and Firefox for Android 142 or newer. The Firefox add-on id is `botanical-synonyms@saatpilot.de`.
+Firefox 140 or newer is required, and Firefox for Android 142 or newer. The Firefox add-on id is `botanical-synonyms@saatpilot.de`. The Thunderbird add-on id is `botanical-synonyms-tb@saatpilot.de`.
 
 ### Load an unpacked build
 
@@ -79,6 +79,7 @@ The same tool is published for other platforms. Each folder is one port. Shop: [
 | Joomla | [joomla/](joomla/) | Joomla 4/5/6 module `mod_saatpilot_synonyms`. See [joomla/mod_saatpilot_synonyms/README.md](joomla/mod_saatpilot_synonyms/README.md). |
 | npm | [npm/](npm/) | npm package `saatpilot-botanical-synonyms`. See [npm/README.md](npm/README.md). |
 | VS Code | [vscode/](vscode/) | VS Code extension. See [vscode/README.md](vscode/README.md). |
+| Obsidian | separate repository | [github.com/saatpilot/obsidian-botanical-synonyms](https://github.com/saatpilot/obsidian-botanical-synonyms) |
 
 Gleiche Funktion für QGIS, WordPress, LibreOffice, Python, als Userscript sowie für PHP, TYPO3, Drupal, Joomla, npm und VS Code. Entwickelt von [SaatPilot](https://www.saatpilot.de).
 
@@ -97,12 +98,12 @@ Catalogue of Life data is CC BY. GBIF records keep their own dataset licenses. G
 
 ## Settings
 
-The toolbar button turns highlighting on or off and excludes the current site. The options page (German by default) sets:
+The toolbar button turns highlighting on or off and excludes the current site. The options page follows the browser language when that language is English, German, French, Spanish, Italian or Dutch, and otherwise uses English. It sets:
 
 - display mode: synonyms, English common names, or both
 - highlighting on or off
 - a list of hostnames with highlighting disabled
-- UI language: German or English
+- UI language: English, German, French, Spanish, Italian or Dutch
 
 The popover has the same three-way switch, so one click can show the other list without leaving the page. The choice is saved.
 
@@ -112,9 +113,12 @@ The popover has the same three-way switch, so one click can show the other list 
 
 | Path | Use |
 | --- | --- |
-| `dist/saatpilot-botanical-synonyms-chrome.zip` | Chrome Web Store, Brave, Opera |
+| `dist/saatpilot-botanical-synonyms-chrome.zip` | Chrome Web Store, Brave |
 | `dist/saatpilot-botanical-synonyms-edge.zip` | Microsoft Edge Add-ons |
+| `dist/saatpilot-botanical-synonyms-opera.zip` | Opera add-ons (same Chromium package as Chrome) |
 | `dist/saatpilot-botanical-synonyms-firefox.zip` | Firefox AMO |
+| `dist/saatpilot-botanical-synonyms-firefox.xpi` | Firefox AMO, same bytes as the zip |
+| `dist/saatpilot-botanical-synonyms-thunderbird.xpi` | Thunderbird Add-ons |
 | `dist/safari/` | Input for the Safari converter (not a store zip) |
 | `dist/chrome`, `dist/edge`, `dist/firefox` | Unpacked folders |
 
@@ -138,7 +142,7 @@ Do not upload a package until a person has reviewed the listing. This repository
 
 1. Sign in to the [Chrome Web Store developer console](https://chrome.google.com/webstore/devconsole).
 2. Upload `dist/saatpilot-botanical-synonyms-chrome.zip`.
-3. Use the name **SaatPilot botanical synonyms**. The short description comes from `_locales` (German default, English included).
+3. Use the name **SaatPilot botanical synonyms**. The short description comes from `_locales`. English is `default_locale`. German, French, Spanish, Italian and Dutch are included. Paste the listing texts from `docs/store-listings/`.
 4. On the privacy form, state that the extension reads page text locally to find scientific names, and that a click sends only that scientific name to `api.catalogueoflife.org` and `api.gbif.org`. It is not used for advertising and it is not sold. There is no user account.
 5. Justify the host permissions with those two API calls. Justify the content script with local name detection on `http` and `https` pages.
 6. Add screenshots from `docs/screenshots/` if you want them on the listing.
@@ -155,6 +159,12 @@ Do not upload a package until a person has reviewed the listing. This repository
 2. Submit `dist/saatpilot-botanical-synonyms-firefox.zip`.
 3. The extension id is `botanical-synonyms@saatpilot.de`.
 4. For the data-collection questions: page text is processed on the device; the scientific name is sent to Catalogue of Life and GBIF only after a click; results are cached in `storage.local`. The extension does not collect telemetry. The Firefox manifest sets `browser_specific_settings.gecko.data_collection_permissions.required` to `["none"]`, `strict_min_version` to `140.0`, and `gecko_android.strict_min_version` to `142.0`.
+
+### Thunderbird
+
+1. Sign in to [addons.thunderbird.net](https://addons.thunderbird.net/developers/).
+2. Submit `dist/saatpilot-botanical-synonyms-thunderbird.xpi` (also copied to `release/1.1.0/`).
+3. The add-on id is `botanical-synonyms-tb@saatpilot.de`. It is not the Firefox id.
 
 ### Opera
 

@@ -1,0 +1,12 @@
+{
+  "displayName": "SaatPilot synonymes botaniques",
+  "description": "Rechercher et remplacer les synonymes botaniques, les noms acceptés et les noms communs anglais des noms scientifiques (Catalogue of Life, GBIF) dans l'éditeur.",
+  "config.title": "SaatPilot synonymes botaniques",
+  "config.language": "Langue des libellés et des messages. Automatique suit la langue de l'éditeur, sinon l'anglais.",
+  "config.author": "Inclure la citation d'auteur (p. ex. « L. ») lors du remplacement d'un nom de plante.",
+  "cmd.lookup": "Rechercher les synonymes botaniques",
+  "cmd.replace": "Remplacer le nom de plante par le nom accepté",
+  "cmd.list": "Lister les noms de plantes de ce document",
+  "cmd.report": "Afficher le rapport de synonymes d'un nom de plante",
+  "cmd.website": "Ouvrir le site de SaatPilot"
+}

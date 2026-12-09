@@ -14,15 +14,39 @@ function selected(name) {
   return node ? node.value : "";
 }
 
+function extensionTitle() {
+  const api = ext.i18n;
+  const localized = api && typeof api.getMessage === "function" ? api.getMessage("extName") : "";
+  return localized || "SaatPilot botanical synonyms";
+}
+
+function ensureLanguageRadios() {
+  const field = document.getElementById("language-field");
+  if (field.dataset.ready === "1") return;
+  for (const code of settingsApi.LANGUAGES) {
+    const label = document.createElement("label");
+    const input = document.createElement("input");
+    input.type = "radio";
+    input.name = "language";
+    input.value = code;
+    const span = document.createElement("span");
+    span.id = "lang-" + code;
+    label.append(input, document.createTextNode(" "), span);
+    field.append(label);
+  }
+  field.dataset.ready = "1";
+}
+
 function render() {
   const lang = selected("language") || settings.language;
   document.documentElement.lang = lang;
-  document.title = "SaatPilot botanical synonyms";
+  document.title = extensionTitle();
   text("title", i18n.t(lang, "optionsTitle"));
   text("intro", i18n.t(lang, "optionsIntro"));
   text("language-label", i18n.t(lang, "language"));
-  text("lang-de", i18n.t(lang, "german"));
-  text("lang-en", i18n.t(lang, "english"));
+  for (const code of settingsApi.LANGUAGES) {
+    text("lang-" + code, i18n.t(lang, settingsApi.LANGUAGE_LABEL_KEYS[code]));
+  }
   text("mode-label", i18n.t(lang, "displayMode"));
   text("mode-synonyms", i18n.t(lang, "synonyms"));
   text("mode-vernacular", i18n.t(lang, "englishNames"));
@@ -77,8 +101,14 @@ function addHost() {
 }
 
 async function init() {
+  ensureLanguageRadios();
   const stored = await ext.storage.local.get("settings");
-  settings = settingsApi.normalizeSettings(stored.settings);
+  const raw = stored.settings && typeof stored.settings === "object" ? { ...stored.settings } : {};
+  if (!raw.language) {
+    const ui = ext.i18n && typeof ext.i18n.getUILanguage === "function" ? ext.i18n.getUILanguage() : "en";
+    raw.language = settingsApi.preferredLanguage(ui);
+  }
+  settings = settingsApi.normalizeSettings(raw);
   applyToForm();
   document.querySelectorAll('input[name="language"]').forEach((input) => {
     input.addEventListener("change", render);

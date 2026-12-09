@@ -6,7 +6,7 @@ Joomla-4.4-/5-/6-Modul, das **akzeptierten Namen, Status, Familie, Synonyme** (C
 
 ## Installation
 
-*System > Installieren > Erweiterungen > Paketdatei hochladen*, `mod_saatpilot_synonyms-1.0.0.zip` wählen. Danach ein Modul vom Typ **Botanical Synonyms (SaatPilot)** anlegen (*Inhalt > Module (Seite)*), Position und Menüzuweisung wählen. Optionen: fester Pflanzenname (sonst erhalten Besucher ein Suchformular mit CSRF-Schutz), Anzeige, Sprache der Beschriftungen, maximale Anzahl Synonyme. Ergebnisse werden 30 Tage im Joomla-Cache gehalten. Updates kommen über das Joomla-Update-System.
+*System > Installieren > Erweiterungen > Paketdatei hochladen*, `mod_saatpilot_synonyms-1.1.0.zip` wählen. Danach ein Modul vom Typ **Botanical Synonyms (SaatPilot)** anlegen (*Inhalt > Module (Seite)*), Position und Menüzuweisung wählen. Optionen: fester Pflanzenname (sonst erhalten Besucher ein Suchformular mit CSRF-Schutz), Anzeige, Sprache der Beschriftungen, maximale Anzahl Synonyme. Ergebnisse werden 30 Tage im Joomla-Cache gehalten. Updates kommen über das Joomla-Update-System.
 
 Landingpage für das Joomla Extensions Directory: siehe `../landing/index.html`.
 
@@ -14,7 +14,7 @@ Von [SaatPilot](https://www.saatpilot.de), Online-Saatgutshop aus Deutschland. Q
 
 ## Datenquellen und Datenschutz
 
-* Catalogue of Life (Datensatz `3LR`), `https://api.catalogueoflife.org`: akzeptierte Namen und Synonyme. [Nutzungsbedingungen](https://www.catalogueoflife.org/about/termsofuse)
+* Catalogue of Life (Datensatz `3LR`), `https://api.catalogueoflife.org`: akzeptierte Namen und Synonyme. [Nutzungsbedingungen](https://www.catalogueoflife.org/howto/cite)
 * GBIF Backbone, `https://api.gbif.org`: englische Trivialnamen und Ersatz-Abgleich. [Nutzungsbedingungen](https://www.gbif.org/terms)
 
 An diese beiden Schnittstellen wird nur der nachgeschlagene Pflanzenname gesendet. Die Erkennung von Pflanzennamen im Text läuft offline mit einer mitgelieferten Liste von rund 41.500 Pflanzengattungen aus dem Catalogue of Life.

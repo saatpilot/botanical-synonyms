@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="nl" datatype="plaintext" original="locallang.xlf" product-name="saatpilot_synonyms">
+        <body>
+            <trans-unit id="plugin.title"><source>Botanical synonyms lookup (SaatPilot)</source><target>Opzoeken van botanische synoniemen (SaatPilot)</target></trans-unit>
+            <trans-unit id="plugin.description"><source>Search form for scientific plant names: accepted name, synonyms and English common names.</source><target>Zoekformulier voor wetenschappelijke plantennamen: geaccepteerde naam, synoniemen en Engelse volksnamen.</target></trans-unit>
+            <trans-unit id="flexform.sheet"><source>Botanical synonyms</source><target>Botanische synoniemen</target></trans-unit>
+            <trans-unit id="flexform.mode"><source>What to show</source><target>Wat tonen</target></trans-unit>
+            <trans-unit id="flexform.mode.both"><source>Synonyms and English common names</source><target>Synoniemen en Engelse volksnamen</target></trans-unit>
+            <trans-unit id="flexform.mode.synonyms"><source>Synonyms only</source><target>Alleen synoniemen</target></trans-unit>
+            <trans-unit id="flexform.mode.vernacular"><source>English common names only</source><target>Alleen Engelse volksnamen</target></trans-unit>
+            <trans-unit id="flexform.language"><source>Language of the result labels</source><target>Taal van de labels</target></trans-unit>
+            <trans-unit id="flexform.language.auto"><source>Automatic (site language)</source><target>Automatisch (taal van de site)</target></trans-unit>
+            <trans-unit id="flexform.language.en"><source>English</source><target>Engels</target></trans-unit>
+            <trans-unit id="flexform.language.de"><source>German</source><target>Duits</target></trans-unit>
+            <trans-unit id="flexform.language.fr"><source>French</source><target>Frans</target></trans-unit>
+            <trans-unit id="flexform.language.es"><source>Spanish</source><target>Spaans</target></trans-unit>
+            <trans-unit id="flexform.language.it"><source>Italian</source><target>Italiaans</target></trans-unit>
+            <trans-unit id="flexform.language.nl"><source>Dutch</source><target>Nederlands</target></trans-unit>
+            <trans-unit id="flexform.limit"><source>Maximum number of synonyms</source><target>Maximaal aantal synoniemen</target></trans-unit>
+            <trans-unit id="flexform.limit.description"><source>0 = show all</source><target>0 = alles tonen</target></trans-unit>
+            <trans-unit id="flexform.name"><source>Fixed plant name (optional)</source><target>Vaste plantennaam (optioneel)</target></trans-unit>
+            <trans-unit id="flexform.name.description"><source>If set, the plugin shows this plant name directly instead of a search form.</source><target>Als dit is ingevuld, toont de plugin deze plantennaam direct in plaats van een zoekformulier.</target></trans-unit>
+            <trans-unit id="form.label"><source>Scientific plant name</source><target>Wetenschappelijke plantennaam</target></trans-unit>
+            <trans-unit id="form.placeholder"><source>e.g. Nepeta cataria</source><target>bijv. Nepeta cataria</target></trans-unit>
+            <trans-unit id="form.submit"><source>Look up</source><target>Opzoeken</target></trans-unit>
+            <trans-unit id="result.error"><source>The lookup failed because Catalogue of Life and GBIF could not be reached. Please try again later.</source><target>De zoekopdracht is mislukt omdat Catalogue of Life en GBIF niet bereikbaar waren. Probeer het later opnieuw.</target></trans-unit>
+            <trans-unit id="result.again"><source>New search</source><target>Nieuwe zoekopdracht</target></trans-unit>
+            <trans-unit id="result.empty"><source>Please enter a scientific plant name with at least 5 characters.</source><target>Voer een wetenschappelijke plantennaam van minstens 5 tekens in.</target></trans-unit>
+        </body>
+    </file>
+</xliff>

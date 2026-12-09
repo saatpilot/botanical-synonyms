@@ -1,6 +1,6 @@
 {
   "name": "saatpilot-botanical-synonyms",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Botanical synonyms (Catalogue of Life), accepted names, families and English common names (GBIF) for scientific plant names, plus offline plant name detection in text. By SaatPilot.",
   "keywords": ["botany", "plants", "taxonomy", "synonyms", "catalogue-of-life", "gbif", "seeds", "saatpilot"],
   "homepage": "https://www.saatpilot.de",

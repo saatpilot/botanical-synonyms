@@ -37,12 +37,28 @@
                                     <value>auto</value>
                                 </numIndex>
                                 <numIndex index="1">
-                                    <label>English</label>
+                                    <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.language.en</label>
                                     <value>en</value>
                                 </numIndex>
                                 <numIndex index="2">
-                                    <label>Deutsch</label>
+                                    <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.language.de</label>
                                     <value>de</value>
+                                </numIndex>
+                                <numIndex index="3">
+                                    <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.language.fr</label>
+                                    <value>fr</value>
+                                </numIndex>
+                                <numIndex index="4">
+                                    <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.language.es</label>
+                                    <value>es</value>
+                                </numIndex>
+                                <numIndex index="5">
+                                    <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.language.it</label>
+                                    <value>it</value>
+                                </numIndex>
+                                <numIndex index="6">
+                                    <label>LLL:EXT:saatpilot_synonyms/Resources/Private/Language/locallang.xlf:flexform.language.nl</label>
+                                    <value>nl</value>
                                 </numIndex>
                             </items>
                         </config>

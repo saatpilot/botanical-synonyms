@@ -12,6 +12,9 @@ function text(id, value) {
 function render() {
   const lang = settings.language;
   document.documentElement.lang = lang;
+  const api = ext.i18n;
+  const localizedName = api && typeof api.getMessage === "function" ? api.getMessage("extName") : "";
+  document.title = localizedName || "SaatPilot botanical synonyms";
   text("title", i18n.t(lang, "popupTitle"));
   text("blurb", i18n.t(lang, "popupBlurb"));
   text("highlight-label", i18n.t(lang, "highlight"));
@@ -42,7 +45,12 @@ async function persist(next) {
 
 async function init() {
   const stored = await ext.storage.local.get("settings");
-  settings = settingsApi.normalizeSettings(stored.settings);
+  const raw = stored.settings && typeof stored.settings === "object" ? { ...stored.settings } : {};
+  if (!raw.language) {
+    const ui = ext.i18n && typeof ext.i18n.getUILanguage === "function" ? ext.i18n.getUILanguage() : "en";
+    raw.language = settingsApi.preferredLanguage(ui);
+  }
+  settings = settingsApi.normalizeSettings(raw);
   try {
     const [tab] = await ext.tabs.query({ active: true, currentWindow: true });
     if (tab && tab.id != null) {

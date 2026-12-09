@@ -1,0 +1,4 @@
+Seleccione un nombre científico de planta (p. ej. Nepeta cataria) en Writer, Calc o Impress y elija Herramientas > Sinónimos botánicos (SaatPilot). Un cuadro de diálogo muestra el nombre aceptado, el estado taxonómico, la familia, todos los sinónimos conocidos (Catalogue of Life) y los nombres comunes en inglés (GBIF). En Writer también basta con colocar el cursor sobre el nombre.
+Solo el nombre seleccionado se envía a las API públicas api.catalogueoflife.org y api.gbif.org. Sin seguimiento.
+Hecho por SaatPilot, tienda de semillas en línea de Alemania: https://www.saatpilot.de - Código: https://github.com/saatpilot/botanical-synonyms
+Catalogue of Life: https://www.catalogueoflife.org/howto/cite (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Contact: https://www.catalogueoflife.org/howto/contact

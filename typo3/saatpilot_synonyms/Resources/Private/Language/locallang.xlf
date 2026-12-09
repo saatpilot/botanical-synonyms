@@ -11,6 +11,12 @@
             <trans-unit id="flexform.mode.vernacular"><source>English common names only</source></trans-unit>
             <trans-unit id="flexform.language"><source>Language of the result labels</source></trans-unit>
             <trans-unit id="flexform.language.auto"><source>Automatic (site language)</source></trans-unit>
+            <trans-unit id="flexform.language.en"><source>English</source></trans-unit>
+            <trans-unit id="flexform.language.de"><source>German</source></trans-unit>
+            <trans-unit id="flexform.language.fr"><source>French</source></trans-unit>
+            <trans-unit id="flexform.language.es"><source>Spanish</source></trans-unit>
+            <trans-unit id="flexform.language.it"><source>Italian</source></trans-unit>
+            <trans-unit id="flexform.language.nl"><source>Dutch</source></trans-unit>
             <trans-unit id="flexform.limit"><source>Maximum number of synonyms</source></trans-unit>
             <trans-unit id="flexform.limit.description"><source>0 = show all</source></trans-unit>
             <trans-unit id="flexform.name"><source>Fixed plant name (optional)</source></trans-unit>

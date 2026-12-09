@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="es" datatype="plaintext" original="locallang.xlf" product-name="saatpilot_synonyms">
+        <body>
+            <trans-unit id="plugin.title"><source>Botanical synonyms lookup (SaatPilot)</source><target>Consulta de sinónimos botánicos (SaatPilot)</target></trans-unit>
+            <trans-unit id="plugin.description"><source>Search form for scientific plant names: accepted name, synonyms and English common names.</source><target>Formulario de búsqueda de nombres científicos de plantas: nombre aceptado, sinónimos y nombres comunes en inglés.</target></trans-unit>
+            <trans-unit id="flexform.sheet"><source>Botanical synonyms</source><target>Sinónimos botánicos</target></trans-unit>
+            <trans-unit id="flexform.mode"><source>What to show</source><target>Qué mostrar</target></trans-unit>
+            <trans-unit id="flexform.mode.both"><source>Synonyms and English common names</source><target>Sinónimos y nombres comunes en inglés</target></trans-unit>
+            <trans-unit id="flexform.mode.synonyms"><source>Synonyms only</source><target>Solo sinónimos</target></trans-unit>
+            <trans-unit id="flexform.mode.vernacular"><source>English common names only</source><target>Solo nombres comunes en inglés</target></trans-unit>
+            <trans-unit id="flexform.language"><source>Language of the result labels</source><target>Idioma de las etiquetas</target></trans-unit>
+            <trans-unit id="flexform.language.auto"><source>Automatic (site language)</source><target>Automático (idioma del sitio)</target></trans-unit>
+            <trans-unit id="flexform.language.en"><source>English</source><target>Inglés</target></trans-unit>
+            <trans-unit id="flexform.language.de"><source>German</source><target>Alemán</target></trans-unit>
+            <trans-unit id="flexform.language.fr"><source>French</source><target>Francés</target></trans-unit>
+            <trans-unit id="flexform.language.es"><source>Spanish</source><target>Español</target></trans-unit>
+            <trans-unit id="flexform.language.it"><source>Italian</source><target>Italiano</target></trans-unit>
+            <trans-unit id="flexform.language.nl"><source>Dutch</source><target>Neerlandés</target></trans-unit>
+            <trans-unit id="flexform.limit"><source>Maximum number of synonyms</source><target>Número máximo de sinónimos</target></trans-unit>
+            <trans-unit id="flexform.limit.description"><source>0 = show all</source><target>0 = mostrar todos</target></trans-unit>
+            <trans-unit id="flexform.name"><source>Fixed plant name (optional)</source><target>Nombre de planta fijo (opcional)</target></trans-unit>
+            <trans-unit id="flexform.name.description"><source>If set, the plugin shows this plant name directly instead of a search form.</source><target>Si se indica, el plugin muestra directamente este nombre de planta en lugar de un formulario de búsqueda.</target></trans-unit>
+            <trans-unit id="form.label"><source>Scientific plant name</source><target>Nombre científico de la planta</target></trans-unit>
+            <trans-unit id="form.placeholder"><source>e.g. Nepeta cataria</source><target>p. ej. Nepeta cataria</target></trans-unit>
+            <trans-unit id="form.submit"><source>Look up</source><target>Consultar</target></trans-unit>
+            <trans-unit id="result.error"><source>The lookup failed because Catalogue of Life and GBIF could not be reached. Please try again later.</source><target>La consulta ha fallado porque Catalogue of Life y GBIF no estaban disponibles. Inténtelo más tarde.</target></trans-unit>
+            <trans-unit id="result.again"><source>New search</source><target>Nueva búsqueda</target></trans-unit>
+            <trans-unit id="result.empty"><source>Please enter a scientific plant name with at least 5 characters.</source><target>Introduzca un nombre científico de planta de al menos 5 caracteres.</target></trans-unit>
+        </body>
+    </file>
+</xliff>

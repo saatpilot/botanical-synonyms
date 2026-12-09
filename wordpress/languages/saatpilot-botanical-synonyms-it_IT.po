@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: SaatPilot botanical synonyms 1.1.0\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Botanical Synonyms"
+msgstr "Sinonimi botanici"
+
+msgid "Settings"
+msgstr "Impostazioni"
+
+msgid "Synonyms"
+msgstr "Sinonimi"
+
+msgid "English common names"
+msgstr "Nomi comuni inglesi"
+
+msgid "Both"
+msgstr "Entrambi"
+
+msgid "Automatic (site language)"
+msgstr "Automatico (lingua del sito)"
+
+msgid "German"
+msgstr "Tedesco"
+
+msgid "English"
+msgstr "Inglese"
+
+msgid "French"
+msgstr "Francese"
+
+msgid "Spanish"
+msgstr "Spagnolo"
+
+msgid "Italian"
+msgstr "Italiano"
+
+msgid "Dutch"
+msgstr "Olandese"
+
+msgid "Automatic markup"
+msgstr "Marcatura automatica"
+
+msgid "Detect scientific plant names on single posts and pages"
+msgstr "Riconoscere i nomi scientifici delle piante nei singoli articoli e nelle pagine"
+
+msgid "Content area (CSS selector)"
+msgstr "Area del contenuto (selettore CSS)"
+
+msgid "The first element matching this selector is scanned for plant names."
+msgstr "Il primo elemento che corrisponde a questo selettore viene analizzato per i nomi delle piante."
+
+msgid "Popover shows"
+msgstr "Il riquadro mostra"
+
+msgid "Popover language"
+msgstr "Lingua del riquadro"
+
+msgid "Credit link"
+msgstr "Link di attribuzione"
+
+msgid "Show a small \"SaatPilot\" credit link in the popover (off by default)"
+msgstr "Mostra un piccolo link «SaatPilot» nel riquadro (disattivato per impostazione predefinita)"
+
+msgid "Shortcode:"
+msgstr "Shortcode:"
+
+msgid "When a visitor clicks a plant name, only that name is sent from the visitor's browser to api.catalogueoflife.org and api.gbif.org. See the plugin readme for details."
+msgstr "Quando un visitatore fa clic su un nome di pianta, solo quel nome viene inviato dal suo browser a api.catalogueoflife.org e api.gbif.org. Vedere il readme del plugin."
+

@@ -1,0 +1,12 @@
+{
+  "displayName": "SaatPilot botanische synoniemen",
+  "description": "Botanische synoniemen, geaccepteerde namen en Engelse volksnamen van wetenschappelijke plantennamen (Catalogue of Life, GBIF) opzoeken en vervangen in de editor.",
+  "config.title": "SaatPilot botanische synoniemen",
+  "config.language": "Taal van labels en berichten. Automatisch volgt de weergavetaal van de editor, anders Engels.",
+  "config.author": "De auteurscitatie (bijv. „L.”) meenemen bij het vervangen van een plantennaam.",
+  "cmd.lookup": "Botanische synoniemen opzoeken",
+  "cmd.replace": "Plantnaam vervangen door de geaccepteerde naam",
+  "cmd.list": "Plantennamen in dit document weergeven",
+  "cmd.report": "Synoniemenrapport van een plantennaam tonen",
+  "cmd.website": "SaatPilot-website openen"
+}

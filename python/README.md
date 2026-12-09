@@ -52,7 +52,7 @@ for hit in find_plant_names("We sowed Psophocarpus tetragonolobus (L.) DC. and N
 
 ## Data sources and privacy
 
-* Catalogue of Life checklist (dataset `3LR`), `https://api.catalogueoflife.org` – accepted names and synonyms. [Terms](https://www.catalogueoflife.org/about/termsofuse)
+* Catalogue of Life checklist (dataset `3LR`), `https://api.catalogueoflife.org` – accepted names and synonyms. [Terms](https://www.catalogueoflife.org/howto/cite)
 * GBIF backbone, `https://api.gbif.org` – English vernacular names and fallback matching. [Terms](https://www.gbif.org/terms)
 
 Only the plant name you look up is sent to these APIs. Name detection (`find_plant_names`) runs fully offline using a bundled list of ~41,500 plant genera from the Catalogue of Life.

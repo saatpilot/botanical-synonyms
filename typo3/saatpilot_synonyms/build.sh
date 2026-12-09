@@ -2,7 +2,7 @@
 # Builds the TER archive (self-contained: bundles the PHP library for classic, non-Composer installs).
 set -eu
 cd "$(dirname "$0")"
-CORE=../../packagist
+CORE=../../php
 BUNDLE=Resources/Private/PHP
 rm -rf "$BUNDLE" && mkdir -p "$BUNDLE/botanical-synonyms"
 cp -r "$CORE/src" "$CORE/data" "$CORE/LICENSE" "$BUNDLE/botanical-synonyms/"

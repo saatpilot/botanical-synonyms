@@ -30,7 +30,7 @@ final class SynonymsHelper
     /**
      * @param   string  $name      Scientific plant name
      * @param   string  $mode      both|synonyms|vernacular
-     * @param   string  $language  en|de
+     * @param   string  $language  en|de|fr|es|it|nl
      * @param   int     $limit     Maximum number of synonyms, 0 = all
      *
      * @return  string  Escaped HTML
@@ -51,7 +51,7 @@ final class SynonymsHelper
             $record = $cache->get([self::class, 'lookup'], [$query], 'taxon_' . sha1(mb_strtolower($query)));
         }
         $mode = \in_array($mode, ['synonyms', 'vernacular', 'both'], true) ? $mode : 'both';
-        return Formatter::html($record, $mode, $language === 'de' ? 'de' : 'en', max(0, $limit));
+        return Formatter::html($record, $mode, Formatter::normalizeLang($language), max(0, $limit));
     }
 
     /**

@@ -55,7 +55,7 @@ final class LookupService
     public function renderHtml(array $record, string $mode = 'both', string $language = 'en', int $limit = 0): string
     {
         $mode = in_array($mode, ['synonyms', 'vernacular', 'both'], true) ? $mode : 'both';
-        return Formatter::html($record, $mode, $language === 'de' ? 'de' : 'en', max(0, $limit));
+        return Formatter::html($record, $mode, Formatter::normalizeLang($language), max(0, $limit));
     }
 
     private function fetch(string $url): mixed

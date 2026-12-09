@@ -26,8 +26,8 @@ from qgis.PyQt.QtWidgets import (
 from .botanical.api import LookupError_, lookup_taxon
 from .botanical.detect import find_plant_names
 from .botanical.format import format_record
+from .i18n import tr, ui_language
 
-MENU = "&SaatPilot Botanical Synonyms"
 HOMEPAGE = "https://www.saatpilot.de"
 
 
@@ -42,18 +42,19 @@ class LookupDialog(QDialog):
         super().__init__(parent)
         self.iface = iface
         self.fetch = fetch or _fetch
-        self.setWindowTitle("Botanical Synonyms – SaatPilot")
+        self.lang = ui_language()
+        self.setWindowTitle(tr("window", self.lang))
         self.resize(520, 560)
 
         self.name_edit = QLineEdit()
-        self.name_edit.setPlaceholderText("Scientific plant name, e.g. Nepeta cataria")
-        self.lookup_button = QPushButton("Look up")
+        self.name_edit.setPlaceholderText(tr("placeholder", self.lang))
+        self.lookup_button = QPushButton(tr("lookup", self.lang))
         self.mode_combo = QComboBox()
-        self.mode_combo.addItem("Synonyms + English names", "both")
-        self.mode_combo.addItem("Synonyms", "synonyms")
-        self.mode_combo.addItem("English common names", "vernacular")
+        self.mode_combo.addItem(tr("modeBoth", self.lang), "both")
+        self.mode_combo.addItem(tr("modeSynonyms", self.lang), "synonyms")
+        self.mode_combo.addItem(tr("modeEnglish", self.lang), "vernacular")
         self.field_combo = QComboBox()
-        self.selection_button = QPushButton("Use selected feature")
+        self.selection_button = QPushButton(tr("useSelection", self.lang))
         self.output = QTextBrowser()
         self.output.setOpenExternalLinks(True)
 
@@ -61,12 +62,10 @@ class LookupDialog(QDialog):
         row.addWidget(self.name_edit, 1)
         row.addWidget(self.lookup_button)
         layer_row = QHBoxLayout()
-        layer_row.addWidget(QLabel("Field of active layer:"))
+        layer_row.addWidget(QLabel(tr("field", self.lang)))
         layer_row.addWidget(self.field_combo, 1)
         layer_row.addWidget(self.selection_button)
-        credit = QLabel(
-            'Data: Catalogue of Life, GBIF · Plugin by <a href="{0}">SaatPilot</a>'.format(HOMEPAGE)
-        )
+        credit = QLabel(tr("credit", self.lang).format(HOMEPAGE))
         credit.setOpenExternalLinks(True)
         buttons = QDialogButtonBox(QDialogButtonBox.StandardButton.Close)
         buttons.rejected.connect(self.reject)
@@ -111,7 +110,7 @@ class LookupDialog(QDialog):
             return
         features = layer.selectedFeatures()
         if not features:
-            self.output.setPlainText("Select a feature in the active layer first.")
+            self.output.setPlainText(tr("selectFirst", self.lang))
             return
         value = features[0][self.field_combo.currentText()]
         text = "" if value is None else str(value)
@@ -123,13 +122,13 @@ class LookupDialog(QDialog):
         name = self.name_edit.text().strip()
         if not name:
             return
-        self.output.setPlainText("Loading …")
+        self.output.setPlainText(tr("loading", self.lang))
         QApplication.setOverrideCursor(Qt.CursorShape.WaitCursor)
         try:
             self.record = lookup_taxon(name, self.fetch)
         except LookupError_:
             self.record = None
-            self.output.setPlainText("Catalogue of Life and GBIF are not reachable right now. Please try again later.")
+            self.output.setPlainText(tr("network", self.lang))
             return
         finally:
             QApplication.restoreOverrideCursor()
@@ -137,7 +136,7 @@ class LookupDialog(QDialog):
 
     def _rerender(self):
         if self.record is not None:
-            self.output.setPlainText(format_record(self.record, self.mode_combo.currentData(), "en"))
+            self.output.setPlainText(format_record(self.record, self.mode_combo.currentData(), self.lang))
 
 
 class BotanicalSynonymsPlugin:
@@ -148,15 +147,15 @@ class BotanicalSynonymsPlugin:
 
     def initGui(self):  # noqa: N802 (QGIS API name)
         icon = QIcon(os.path.join(os.path.dirname(__file__), "icon.png"))
-        self.action = QAction(icon, "Botanical Synonyms (SaatPilot)", self.iface.mainWindow())
-        self.action.setToolTip("Look up botanical synonyms and English common names of a plant name")
+        self.action = QAction(icon, tr("action"), self.iface.mainWindow())
+        self.action.setToolTip(tr("tooltip"))
         self.action.triggered.connect(self.show_dialog)
         self.iface.addToolBarIcon(self.action)
-        self.iface.addPluginToMenu(MENU, self.action)
+        self.iface.addPluginToMenu(tr("menu"), self.action)
 
     def unload(self):
         if self.action is not None:
-            self.iface.removePluginMenu(MENU, self.action)
+            self.iface.removePluginMenu(tr("menu"), self.action)
             self.iface.removeToolBarIcon(self.action)
             self.action = None
         if self.dialog is not None:

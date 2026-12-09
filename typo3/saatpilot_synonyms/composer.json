@@ -22,7 +22,7 @@
         "typo3/cms-core": "^12.4 || ^13.4",
         "typo3/cms-extbase": "^12.4 || ^13.4",
         "typo3/cms-fluid": "^12.4 || ^13.4",
-        "saatpilot/botanical-synonyms": "^1.0"
+        "saatpilot/botanical-synonyms": "^1.1"
     },
     "autoload": {
         "psr-4": {

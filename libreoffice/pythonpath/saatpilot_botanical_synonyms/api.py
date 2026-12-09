@@ -16,7 +16,7 @@ from typing import Any, Callable, Dict, List, Optional
 COL_DATASET = "3LR"
 COL_ORIGIN = "https://api.catalogueoflife.org"
 GBIF_ORIGIN = "https://api.gbif.org/v1"
-USER_AGENT = "saatpilot-botanical-synonyms/1.0 (+https://www.saatpilot.de)"
+USER_AGENT = "saatpilot-botanical-synonyms/1.1 (+https://www.saatpilot.de)"
 TIMEOUT = 15
 
 ACCEPTED_STATUSES = {"accepted", "provisionally accepted"}
@@ -35,8 +35,10 @@ class LookupError_(RuntimeError):
 
 
 def _default_fetch(url: str) -> Any:
+    if not isinstance(url, str) or not url.startswith("https://"):
+        raise LookupError_("Refusing a non-HTTPS URL")
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
-    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:  # noqa: S310 (fixed https origins)
+    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:  # noqa: S310  # nosec B310
         return json.loads(response.read().decode("utf-8"))
 
 

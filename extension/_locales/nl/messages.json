@@ -1,0 +1,242 @@
+{
+  "extName": {
+    "message": "SaatPilot botanische synoniemen",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Herkent wetenschappelijke plantennamen en toont synoniemen en Engelse volksnamen.",
+    "description": "extDescription"
+  },
+  "popupTitle": {
+    "message": "SaatPilot",
+    "description": "popupTitle"
+  },
+  "popupBlurb": {
+    "message": "Wetenschappelijke plantennamen op de pagina herkennen.",
+    "description": "popupBlurb"
+  },
+  "highlight": {
+    "message": "Markering",
+    "description": "highlight"
+  },
+  "highlightOn": {
+    "message": "Markering staat aan",
+    "description": "highlightOn"
+  },
+  "highlightOff": {
+    "message": "Markering staat uit",
+    "description": "highlightOff"
+  },
+  "thisSite": {
+    "message": "Deze website",
+    "description": "thisSite"
+  },
+  "disableSite": {
+    "message": "Verbergen op deze site",
+    "description": "disableSite"
+  },
+  "enableSite": {
+    "message": "Deze site weer markeren",
+    "description": "enableSite"
+  },
+  "siteUnavailable": {
+    "message": "Niet beschikbaar op deze pagina.",
+    "description": "siteUnavailable"
+  },
+  "openOptions": {
+    "message": "Instellingen",
+    "description": "openOptions"
+  },
+  "optionsTitle": {
+    "message": "Instellingen",
+    "description": "optionsTitle"
+  },
+  "optionsIntro": {
+    "message": "SaatPilot herkent wetenschappelijke plantennamen lokaal. Pas een klik vraagt synoniemen op bij Catalogue of Life en Engelse volksnamen bij GBIF. Er is geen tracking.",
+    "description": "optionsIntro"
+  },
+  "language": {
+    "message": "Taal",
+    "description": "language"
+  },
+  "german": {
+    "message": "Duits",
+    "description": "german"
+  },
+  "english": {
+    "message": "Engels",
+    "description": "english"
+  },
+  "french": {
+    "message": "Frans",
+    "description": "french"
+  },
+  "spanish": {
+    "message": "Spaans",
+    "description": "spanish"
+  },
+  "italian": {
+    "message": "Italiaans",
+    "description": "italian"
+  },
+  "dutch": {
+    "message": "Nederlands",
+    "description": "dutch"
+  },
+  "displayMode": {
+    "message": "Inhoud van het venster",
+    "description": "displayMode"
+  },
+  "synonyms": {
+    "message": "Synoniemen",
+    "description": "synonyms"
+  },
+  "englishNames": {
+    "message": "Engelse namen",
+    "description": "englishNames"
+  },
+  "both": {
+    "message": "Beide",
+    "description": "both"
+  },
+  "highlightEnabled": {
+    "message": "Namen op webpagina's markeren",
+    "description": "highlightEnabled"
+  },
+  "disabledSites": {
+    "message": "Sites zonder markering",
+    "description": "disabledSites"
+  },
+  "disabledSitesHelp": {
+    "message": "Hostnaam precies zoals in de adresbalk, bijvoorbeeld saatpilot.de.",
+    "description": "disabledSitesHelp"
+  },
+  "addSite": {
+    "message": "Toevoegen",
+    "description": "addSite"
+  },
+  "remove": {
+    "message": "Verwijderen",
+    "description": "remove"
+  },
+  "invalidHost": {
+    "message": "Dat is geen hostnaam.",
+    "description": "invalidHost"
+  },
+  "emptySites": {
+    "message": "Geen sites uitgesloten.",
+    "description": "emptySites"
+  },
+  "save": {
+    "message": "Opslaan",
+    "description": "save"
+  },
+  "saved": {
+    "message": "Opgeslagen.",
+    "description": "saved"
+  },
+  "close": {
+    "message": "Sluiten",
+    "description": "close"
+  },
+  "loading": {
+    "message": "Laden …",
+    "description": "loading"
+  },
+  "notFound": {
+    "message": "Geen plantenrecord in Catalogue of Life of bij GBIF.",
+    "description": "notFound"
+  },
+  "networkError": {
+    "message": "De bronnen zijn nu niet bereikbaar. Probeer het later opnieuw.",
+    "description": "networkError"
+  },
+  "acceptedName": {
+    "message": "Geaccepteerde naam",
+    "description": "acceptedName"
+  },
+  "synonymOf": {
+    "message": "Synoniem van",
+    "description": "synonymOf"
+  },
+  "statusLabel": {
+    "message": "Status",
+    "description": "statusLabel"
+  },
+  "statusAccepted": {
+    "message": "geaccepteerd",
+    "description": "statusAccepted"
+  },
+  "statusProvisional": {
+    "message": "voorlopig geaccepteerd",
+    "description": "statusProvisional"
+  },
+  "statusSynonym": {
+    "message": "synoniem",
+    "description": "statusSynonym"
+  },
+  "statusAmbiguous": {
+    "message": "dubbelzinnig synoniem",
+    "description": "statusAmbiguous"
+  },
+  "family": {
+    "message": "Familie",
+    "description": "family"
+  },
+  "noSynonyms": {
+    "message": "Geen synoniemen geregistreerd.",
+    "description": "noSynonyms"
+  },
+  "noEnglish": {
+    "message": "Geen Engelse volksnamen in GBIF.",
+    "description": "noEnglish"
+  },
+  "homotypicTitle": {
+    "message": "Homotypisch synoniem (hetzelfde type)",
+    "description": "homotypicTitle"
+  },
+  "sourceCol": {
+    "message": "Record in Catalogue of Life",
+    "description": "sourceCol"
+  },
+  "sourceGbif": {
+    "message": "GBIF-record",
+    "description": "sourceGbif"
+  },
+  "countSynonyms": {
+    "message": "$COUNT$ synoniemen",
+    "description": "countSynonyms",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "countNames": {
+    "message": "$COUNT$ Engelse namen",
+    "description": "countNames",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "menuToggleHighlight": {
+    "message": "Markering aan/uit (overal)",
+    "description": "menuToggleHighlight"
+  },
+  "menuToggleSite": {
+    "message": "Aan/uit op deze website",
+    "description": "menuToggleSite"
+  },
+  "menuCycleDisplay": {
+    "message": "Weergave: synoniemen / Engels / beide",
+    "description": "menuCycleDisplay"
+  },
+  "menuCycleLanguage": {
+    "message": "Interfacetaal wisselen",
+    "description": "menuCycleLanguage"
+  }
+}

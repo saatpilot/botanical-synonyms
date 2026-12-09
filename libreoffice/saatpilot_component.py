@@ -20,6 +20,32 @@ IMPLEMENTATION_NAME = "de.saatpilot.BotanicalSynonyms"
 TITLE = "Botanical Synonyms - SaatPilot (www.saatpilot.de)"
 
 
+UI_LANGS = ("en", "de", "fr", "es", "it", "nl")
+UI_TEXT = {
+    "needName": {
+        "en": "Please select a scientific plant name first, e.g. Nepeta cataria.",
+        "de": "Bitte zuerst einen wissenschaftlichen Pflanzennamen markieren, z. B. Nepeta cataria.",
+        "fr": "Veuillez d'abord sélectionner un nom scientifique de plante, p. ex. Nepeta cataria.",
+        "es": "Seleccione primero un nombre científico de planta, p. ej. Nepeta cataria.",
+        "it": "Selezionare prima un nome scientifico di pianta, es. Nepeta cataria.",
+        "nl": "Selecteer eerst een wetenschappelijke plantennaam, bijv. Nepeta cataria.",
+    },
+    "network": {
+        "en": "Catalogue of Life and GBIF are not reachable right now. Please try again later.",
+        "de": "Catalogue of Life und GBIF sind gerade nicht erreichbar. Bitte später erneut versuchen.",
+        "fr": "Le Catalogue of Life et GBIF sont injoignables pour le moment. Veuillez réessayer plus tard.",
+        "es": "Catalogue of Life y GBIF no están disponibles ahora. Inténtelo más tarde.",
+        "it": "Catalogue of Life e GBIF non sono raggiungibili in questo momento. Riprova più tardi.",
+        "nl": "Catalogue of Life en GBIF zijn nu niet bereikbaar. Probeer het later opnieuw.",
+    },
+}
+
+
+def ui_text(lang, key):
+    table = UI_TEXT[key]
+    return table.get(lang) or table["en"]
+
+
 def ui_language(ctx):
     try:
         provider = ctx.ServiceManager.createInstanceWithContext("com.sun.star.configuration.ConfigurationProvider", ctx)
@@ -27,8 +53,9 @@ def ui_language(ctx):
         node.Name = "nodepath"
         node.Value = "/org.openoffice.Setup/L10N"
         access = provider.createInstanceWithArguments("com.sun.star.configuration.ConfigurationAccess", (node,))
-        locale = access.getByName("ooLocale") or ""
-        return "de" if locale.lower().startswith("de") else "en"
+        locale = (access.getByName("ooLocale") or "").lower().replace("_", "-")
+        code = locale.split("-")[0]
+        return code if code in UI_LANGS else "en"
     except Exception:  # noqa: BLE001
         return "en"
 
@@ -63,15 +90,11 @@ def selected_name(doc):
 def build_message(name, lang="en", fetch=None):
     """Lookup + formatting, separated from the UI so it can be tested."""
     if not name:
-        if lang == "de":
-            return ERRORBOX, "Bitte zuerst einen wissenschaftlichen Pflanzennamen markieren, z. B. Nepeta cataria."
-        return ERRORBOX, "Please select a scientific plant name first, e.g. Nepeta cataria."
+        return ERRORBOX, ui_text(lang, "needName")
     try:
         record = lookup_taxon(name, fetch) if fetch else lookup_taxon(name)
     except LookupError_:
-        if lang == "de":
-            return ERRORBOX, "Catalogue of Life und GBIF sind gerade nicht erreichbar. Bitte später erneut versuchen."
-        return ERRORBOX, "Catalogue of Life and GBIF are not reachable right now. Please try again later."
+        return ERRORBOX, ui_text(lang, "network")
     return INFOBOX, format_record(record, "both", lang, limit=40)
 
 

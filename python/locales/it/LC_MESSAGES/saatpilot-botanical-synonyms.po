@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: SaatPilot botanical synonyms 1.1.0\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Accepted name"
+msgstr "Nome accettato"
+
+msgid "Status"
+msgstr "Stato"
+
+msgid "Family"
+msgstr "Famiglia"
+
+msgid "Matched name"
+msgstr "Nome corrispondente"
+
+msgid "Synonyms"
+msgstr "Sinonimi"
+
+msgid "English common names"
+msgstr "Nomi comuni inglesi"
+
+msgid "No synonyms recorded."
+msgstr "Nessun sinonimo registrato."
+
+msgid "No English common names at GBIF."
+msgstr "Nessun nome comune inglese in GBIF."
+
+msgid "No plant entry in Catalogue of Life or GBIF."
+msgstr "Nessuna voce vegetale in Catalogue of Life o in GBIF."
+
+msgid "Sources"
+msgstr "Fonti"
+
+msgid "SaatPilot botanical synonyms"
+msgstr "SaatPilot botanical synonyms"
+
